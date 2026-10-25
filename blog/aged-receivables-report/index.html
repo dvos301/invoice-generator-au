@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DMRRWY61N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7DMRRWY61N');
+  </script>
+  <title>Aged Receivables Report | How to Read &amp; Build One | Invoice-Generator.com.au</title>
+  <meta name="description" content="Aged receivables (aged debtors) report explained: 30/60/90-day buckets, a worked AUD example, Excel and Sheets formulas, and what to do with each bucket.">
+  <link rel="canonical" href="https://invoice-generator.com.au/blog/aged-receivables-report/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css?v=6">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://invoice-generator.com.au/blog/aged-receivables-report/">
+  <meta property="og:title" content="Aged Receivables Report: How to Read One and Build It in Excel or Google Sheets">
+  <meta property="og:description" content="What an aged receivables (aged debtors) report shows, how to read the buckets, the exact spreadsheet formulas to build one, and what to do at 30, 60 and 90 days.">
+  <meta property="og:site_name" content="Invoice-Generator.com.au">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Aged Receivables Report: How to Read One and Build It in Excel or Google Sheets",
+    "description": "Aged receivables (aged debtors) report explained: 30/60/90-day buckets, a worked AUD example, Excel and Sheets formulas, and what to do with each bucket.",
+    "datePublished": "2026-10-24",
+    "dateModified": "2026-10-24",
+    "author": {
+      "@type": "Person",
+      "name": "Dyllan Vosloo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Invoice-Generator.com.au",
+      "url": "https://invoice-generator.com.au/"
+    },
+    "mainEntityOfPage": "https://invoice-generator.com.au/blog/aged-receivables-report/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between aged receivables and aged debtors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There's no difference. Aged receivables, aged debtors and invoice aging report all describe the same report: unpaid customer invoices grouped by how long they've been overdue. Aged debtors is the more common term among Australian accountants."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the standard buckets in an aged receivables report?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Current (not yet due), 1–30 days overdue, 31–60 days, 61–90 days and over 90 days. Some businesses on short terms add a 1–14 day column, but the five standard buckets are what most software and accountants use."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What formula calculates days overdue in Excel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With the report date in C1 and the due date in D4, use =MAX(0,$C$1-D4). It returns the number of days past the due date, or zero if the invoice isn't due yet. Then use an IF or IFS formula to place the result in a bucket."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is an aged receivables report the same as a statement of account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. An aged receivables report is an internal list of every customer who owes you money. A statement of account goes to one customer and lists only their open invoices, often with an aged summary at the bottom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should an overdue invoice be written off?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When you've made reasonable efforts to collect and decided it won't be paid. For businesses on the accruals GST basis, the ATO allows a GST decreasing adjustment once the debt is written off or has been overdue for 12 months or more."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/" aria-label="Invoice-Generator.com.au home">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="3" y="1.5" width="20" height="23" rx="3" fill="#10715a"/><rect x="7" y="7" width="12" height="2" rx="1" fill="#fff"/><rect x="7" y="11.5" width="12" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="7" y="16" width="7" height="2" rx="1" fill="#fff" opacity="0.7"/></svg>
+        invoice-generator<span class="tld">.com.au</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/">Invoice Generator</a>
+        <a href="/invoice-generator-australia/">Australian Tax Invoice</a>
+        <a href="/blog/" class="active">Blog</a>
+        <a href="/about/">About</a>
+        <a href="/invoicing-australia/">Guides &amp; Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="post-header">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> → <a href="/blog/">Blog</a> → Aged receivables report</nav>
+    <span class="pc-tag">Getting paid</span>
+    <h1>Aged Receivables Report: How to Read One and Build It in Excel or Google Sheets</h1>
+    <div class="post-byline">
+      <span class="post-avatar" aria-hidden="true">IG</span>
+      <div class="pb-text">
+        <span class="pb-author">Dyllan Vosloo, Founder</span>
+        <span class="pb-meta">24 October 2026 &middot; 9 min read</span>
+      </div>
+    </div>
+  </div>
+
+  <article class="content article">
+
+    <p class="lead">Aged receivables are your unpaid invoices grouped by how long they've been outstanding, usually into current, 1–30, 31–60, 61–90 and 90+ days overdue. The aged receivables report (in Australia often called an aged debtors report) shows each customer's balance in those columns, so you can see at a glance who owes what and how old it is. The rule for reading it is simple: the further right the money sits, the less likely you are to collect it, so the oldest and largest balances get your attention first.</p>
+
+    <div class="callout"><p><strong>Chasing an old invoice?</strong> Customers often say they never got it. Re-send a clean copy from the free <a href="/invoice-generator-australia/">Australian invoice generator</a> with your ABN, GST, the original invoice date and number, and your bank details.</p></div>
+
+    <h2>What is an aged receivables report?</h2>
+    <p>An aged receivables report is a list of everyone who owes you money, with each balance split by how overdue it is. It's a snapshot on a particular date, normally month-end or the day you run it. Accounting software calls it "aged receivables", accountants often say "aged debtors", and US guides call it an "invoice aging report". They're the same report.</p>
+    <p>Your total <a href="/blog/accounts-receivable/">accounts receivable</a> tells you how much you're owed. The aged report tells you whether that money is healthy or rotting. Two businesses can each be owed $20,000, but if one has most of it in "current" and the other has most of it past 60 days, they're in very different positions.</p>
+
+    <h2>What are the aging buckets in an aged debtors report?</h2>
+    <p>Most Australian software uses five columns: current (not yet due), 1–30 days overdue, 31–60, 61–90 and over 90 days. Each unpaid invoice sits in exactly one column based on how many days have passed since its due date.</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Bucket</th><th>What it means</th><th>Typical cause</th></tr></thead>
+      <tbody>
+        <tr><td>Current</td><td>Issued, but the due date hasn't arrived</td><td>Normal. This is money on its way.</td></tr>
+        <tr><td>1–30 days</td><td>Past the due date by up to a month</td><td>Forgot, waiting for a pay run, invoice sent to the wrong person</td></tr>
+        <tr><td>31–60 days</td><td>Missed at least one payment cycle</td><td>Query or dispute, cash flow trouble, low priority supplier</td></tr>
+        <tr><td>61–90 days</td><td>Ignored two cycles</td><td>Serious cash trouble or a deliberate delay</td></tr>
+        <tr><td>90+ days</td><td>Over three months overdue</td><td>At real risk of never being paid in full</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Days overdue or days since invoice?</h3>
+    <p>Some software ages invoices by invoice date rather than due date. On 30-day terms, an invoice in the "31–60 days" column by invoice date might only be a few days overdue. Check which method your report uses and label it at the top. This guide ages by days past the due date, because that's what tells you when to start chasing.</p>
+
+    <h2>What does an aged receivables report look like?</h2>
+    <p>Here's a worked example for a GST-registered cabinet-maker, run on 31 October 2026. All amounts include GST, because that's what the customer owes.</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Customer</th><th>Current</th><th>1–30</th><th>31–60</th><th>61–90</th><th>90+</th><th>Total</th></tr></thead>
+      <tbody>
+        <tr><td>Harbour Builders</td><td>$6,600</td><td>$3,300</td><td>–</td><td>–</td><td>–</td><td>$9,900</td></tr>
+        <tr><td>Kim Renovations</td><td>$2,200</td><td>–</td><td>$1,650</td><td>–</td><td>–</td><td>$3,850</td></tr>
+        <tr><td>Patel Property Group</td><td>–</td><td>–</td><td>–</td><td>$4,180</td><td>–</td><td>$4,180</td></tr>
+        <tr><td>J. Nguyen (private client)</td><td>–</td><td>$880</td><td>–</td><td>–</td><td>–</td><td>$880</td></tr>
+        <tr><td>Coastline Interiors</td><td>$1,320</td><td>–</td><td>–</td><td>–</td><td>$2,750</td><td>$4,070</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>$10,120</strong></td><td><strong>$4,180</strong></td><td><strong>$1,650</strong></td><td><strong>$4,180</strong></td><td><strong>$2,750</strong></td><td><strong>$22,880</strong></td></tr>
+        <tr><td>% of total</td><td>44.2%</td><td>18.3%</td><td>7.2%</td><td>18.3%</td><td>12.0%</td><td>100%</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>How do you read an aged receivables report?</h2>
+    <p>Read it in four passes: the total, the share that's overdue, the share that's old, and which customers own the old money. Each pass takes seconds once you know what you're looking for.</p>
+    <ol>
+      <li><strong>Total owed: $22,880.</strong> Compare with last month. If the total is climbing while sales are flat, customers are taking longer to pay.</li>
+      <li><strong>Overdue share: 55.8%.</strong> Everything outside "current" adds up to $12,760, more than half the ledger. That's high for a business on 14-day terms.</li>
+      <li><strong>Old share: 30.3%.</strong> The 61–90 and 90+ columns hold $6,930. This is the money most at risk.</li>
+      <li><strong>Who owns it.</strong> Two customers account for all of the old money: Patel Property Group ($4,180 at 61–90 days) and Coastline Interiors ($2,750 at 90+).</li>
+    </ol>
+    <p>Now the action plan. Harbour Builders owes the most but is only slightly late, so a reminder is enough. Patel is the priority: a single large invoice two months overdue needs a phone call this week and a final notice if that fails. Coastline is the warning sign. It has a 90-day-old debt and yet a new $1,320 invoice is sitting in "current", which means you're still extending credit to a customer who hasn't paid for a job from July. Pause new work until the old invoice is settled or a payment plan is agreed.</p>
+    <p>There's a GST angle too. If you account for GST on an accruals basis, you've already paid the ATO the GST inside those balances: $250 of Coastline's $2,750 is GST ($2,750 &divide; 11). That's another reason old debts cost more than they look.</p>
+
+    <h2>How do you build an aged receivables report in Excel or Google Sheets?</h2>
+    <p>You need one list of invoices with a due date and balance, a formula for days overdue, and a formula that drops each invoice into a bucket. A summary table with <code>SUMIFS</code> then totals each customer by bucket. The same formulas work in Excel and Google Sheets.</p>
+    <h3>Step 1: Set up the invoice list</h3>
+    <p>On a sheet named <code>Invoices</code>, put the report date in cell <code>C1</code>. Use <code>=TODAY()</code> for a live report, or type a fixed date such as 31/10/2026 for a month-end snapshot. Then add these headings in row 3 and one invoice per row from row 4:</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Column</th><th>Heading</th><th>Entry or formula (row 4)</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>Invoice no.</td><td>INV-0141</td></tr>
+        <tr><td>B</td><td>Customer</td><td>Patel Property Group</td></tr>
+        <tr><td>C</td><td>Invoice date</td><td>01/08/2026</td></tr>
+        <tr><td>D</td><td>Due date</td><td>15/08/2026</td></tr>
+        <tr><td>E</td><td>Amount incl. GST</td><td>4180</td></tr>
+        <tr><td>F</td><td>Paid to date</td><td>0</td></tr>
+        <tr><td>G</td><td>Balance</td><td><code>=E4-F4</code></td></tr>
+        <tr><td>H</td><td>Days overdue</td><td><code>=MAX(0,$C$1-D4)</code></td></tr>
+        <tr><td>I</td><td>Bucket</td><td>see formula below</td></tr>
+      </tbody>
+    </table></div>
+    <p>With a report date of 31 October 2026, the example invoice shows 77 days overdue, which lands it in the 61–90 bucket. Make sure columns C and D are real dates, not text, or the subtraction returns an error.</p>
+    <h3>Step 2: Add the bucket formula</h3>
+    <p>In <code>I4</code>, paste this and copy it down the column:</p>
+    <div class="example-invoice">
+      <p><code>=IF(G4&lt;=0,"Paid",IF(H4=0,"Current",IF(H4&lt;=30,"1-30",IF(H4&lt;=60,"31-60",IF(H4&lt;=90,"61-90","90+")))))</code></p>
+    </div>
+    <p>If you're on Excel 2019 or later, Microsoft 365 or Google Sheets, the shorter <code>IFS</code> version does the same job:</p>
+    <div class="example-invoice">
+      <p><code>=IFS(G4&lt;=0,"Paid",H4=0,"Current",H4&lt;=30,"1-30",H4&lt;=60,"31-60",H4&lt;=90,"61-90",TRUE,"90+")</code></p>
+    </div>
+    <h3>Step 3: Build the summary by customer</h3>
+    <p>On a second sheet named <code>Summary</code>, type the bucket labels across row 1, exactly as the formula writes them: <code>Current</code> in B1, <code>1-30</code> in C1, <code>31-60</code> in D1, <code>61-90</code> in E1, <code>90+</code> in F1 and <code>Total</code> in G1. In A2, list your customers. In Google Sheets or Microsoft 365, <code>=UNIQUE(Invoices!B4:B500)</code> fills the list for you; otherwise type them in.</p>
+    <div class="example-invoice">
+      <p>B2 (copy across to F and down): <code>=SUMIFS(Invoices!$G:$G,Invoices!$B:$B,$A2,Invoices!$I:$I,B$1)</code></p>
+      <p>G2 (row total): <code>=SUM(B2:F2)</code></p>
+      <p>Totals row, e.g. B20: <code>=SUM(B2:B19)</code></p>
+      <p>Percentage row, e.g. B21: <code>=B20/$G$20</code> (format as %)</p>
+    </div>
+    <p>Prefer a pivot table? Select the invoice list, insert a pivot table, put Customer in rows, Bucket in columns and Balance in values (sum), then filter out "Paid". You get the same grid without the <code>SUMIFS</code>.</p>
+    <p>Two habits keep the report honest. Enter part payments in column F the day they land, so the balance is right. And never delete a cancelled invoice: issue a credit note and record it as a payment against the invoice, so the balance drops to zero and your numbering stays intact.</p>
+
+    <h2>What should you do with each bucket?</h2>
+    <p>Match the action to the age of the debt. Early buckets need reminders; later buckets need written notice and a decision about whether to keep chasing or write the debt off.</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Bucket</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td>Current</td><td>Nothing, or a friendly heads-up two or three days before the due date for large invoices</td></tr>
+        <tr><td>1–30 days</td><td>Reminder email the day after the due date, a second at 7 days, then a phone call. Confirm they received the invoice and it went to the right person.</td></tr>
+        <tr><td>31–60 days</td><td>Send a statement of all open invoices, ask if there's a problem with the work, and offer a payment plan if cash is the issue. Consider pausing new work.</td></tr>
+        <tr><td>61–90 days</td><td>Final notice with a firm date, then a formal letter of demand stating the amount, the deadline and what happens next.</td></tr>
+        <tr><td>90+ days</td><td>Decide: lodge a small claim with your state or territory tribunal or court, hand it to a debt collector, or write it off as a bad debt.</td></tr>
+      </tbody>
+    </table></div>
+    <p>For scripts and timings, see our guide on <a href="/blog/how-to-chase-overdue-invoices-australia/">how to chase overdue invoices</a>. For a repeat customer with several open invoices, a <a href="/blog/statement-of-account/">statement of account</a> puts everything on one page. If a customer genuinely can't pay in one go, a written <a href="/blog/customer-payment-plan/">customer payment plan</a> usually recovers more than a stand-off. When reminders fail, our <a href="/blog/letter-of-demand-template/">letter of demand template</a> is the last step before legal action. If the dispute is with a larger business, the <a href="https://www.asbfeo.gov.au/" target="_blank" rel="noopener">Australian Small Business and Family Enterprise Ombudsman</a> offers dispute support.</p>
+    <h3>When should you write off a debt in the 90+ bucket?</h3>
+    <p>Write it off once you've made reasonable efforts to collect and decided the money isn't coming. Writing off is a bookkeeping decision, not forgiveness, so you can still recover it later. The ATO sets out when a bad debt is deductible on its page about <a href="https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/deductions/deductions-for-unrecoverable-income-bad-debts" target="_blank" rel="noopener">deductions for bad debts</a>. On the accruals GST basis you can also claim back the GST you paid, through a decreasing adjustment on your BAS, once the debt is written off or has been overdue for 12 months or more (see the ATO's <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/completing-your-bas-for-gst/making-adjustments-on-your-activity-statements/types-of-adjustments" target="_blank" rel="noopener">GST adjustment types</a>). Our guide to <a href="/blog/bad-debts-write-off/">writing off bad debts</a> covers the records to keep.</p>
+
+    <h2>How often should you run an aged receivables report?</h2>
+    <p>Weekly if you invoice most days, and at least monthly otherwise. A weekly report catches invoices while they're in the 1–30 column, where a reminder still works. A month-end-only report means some invoices are already six weeks late before you notice.</p>
+    <p>Watch for these patterns from one report to the next:</p>
+    <ul>
+      <li><strong>Money sliding right.</strong> The same invoice moving from 1–30 to 31–60 to 61–90 means your follow-up isn't working.</li>
+      <li><strong>One customer dominating.</strong> If a single customer holds more than a third of your overdue balance, losing them would hurt, and so would their not paying.</li>
+      <li><strong>"Current" shrinking.</strong> Fewer current invoices while overdue grows means new sales are slowing and old ones aren't being collected.</li>
+      <li><strong>Small balances ignored.</strong> A string of $200 invoices in the 90+ column adds up, and it trains customers to treat your invoices as optional.</li>
+    </ul>
+    <p>The aged report is the action list; the <a href="/blog/accounts-receivable-turnover-ratio/">accounts receivable turnover ratio and DSO</a> are the scorecard that tells you whether it's improving over time. Feed the expected payment dates from your aged report into a <a href="/blog/cash-flow-forecast/">cash flow forecast</a> so you know when the money will actually arrive.</p>
+
+    <p class="fineprint">This article is general information, not legal, tax or financial advice. For guidance specific to your situation, see <a href="https://business.gov.au/" target="_blank" rel="noopener">business.gov.au</a> and the <a href="https://www.ato.gov.au/" target="_blank" rel="noopener">ATO</a>, or speak to a registered tax agent or BAS agent.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>What is the difference between aged receivables and aged debtors?</summary><p>There's no difference. Aged receivables, aged debtors and invoice aging report all describe the same report: unpaid customer invoices grouped by how long they've been overdue. Aged debtors is the more common term among Australian accountants.</p></details>
+      <details><summary>What are the standard buckets in an aged receivables report?</summary><p>Current (not yet due), 1–30 days overdue, 31–60 days, 61–90 days and over 90 days. Some businesses on short terms add a 1–14 day column, but the five standard buckets are what most software and accountants use.</p></details>
+      <details><summary>What formula calculates days overdue in Excel?</summary><p>With the report date in C1 and the due date in D4, use =MAX(0,$C$1-D4). It returns the number of days past the due date, or zero if the invoice isn't due yet. Then use an IF or IFS formula to place the result in a bucket.</p></details>
+      <details><summary>Is an aged receivables report the same as a statement of account?</summary><p>No. An aged receivables report is an internal list of every customer who owes you money. A statement of account goes to one customer and lists only their open invoices, often with an aged summary at the bottom.</p></details>
+      <details><summary>When should an overdue invoice be written off?</summary><p>When you've made reasonable efforts to collect and decided it won't be paid. For businesses on the accruals GST basis, the ATO allows a GST decreasing adjustment once the debt is written off or has been overdue for 12 months or more.</p></details>
+    </div>
+
+    <div class="cta-band">
+      <h2>Turn overdue balances into paid invoices</h2>
+      <p>Re-issue a clear tax invoice with your ABN, GST, due date and bank details. Free, no signup, PDF in under a minute.</p>
+      <a class="btn btn-primary" href="/invoice-generator-australia/" style="text-decoration:none; display:inline-flex; width:auto; padding:14px 34px;">Open the Australian invoice generator</a>
+    </div>
+  </article>
+
+  <nav class="post-nav" aria-label="More posts">
+    <a href="/blog/">← All posts</a>
+    <a href="/blog/accounts-receivable-turnover-ratio/">Next: Accounts receivable turnover ratio and DSO →</a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <a class="brand" href="/">invoice-generator<span class="tld">.com.au</span></a>
+        <p class="fineprint">The free invoice generator that respects your time and your data. No signup, no watermarks, no ads — your invoice data never leaves your browser.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Tools</h3>
+          <ul>
+            <li><a href="/">Invoice Generator</a></li>
+            <li><a href="/invoice-generator-australia/">Invoice Generator Australia</a></li>
+            <li><a href="/gst-calculator/">GST Calculator</a></li>
+            <li><a href="/quote-generator/">Quote Generator</a></li>
+            <li><a href="/receipt-generator/">Receipt Generator</a></li>
+            <li><a href="https://invoicesonic.com/?utm_source=invoice-generator.com.au&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="noopener">InvoiceSonic — invoicing app</a></li>
+          </ul>
+        </div>
+        <div><h3>Templates</h3><ul>
+            <li><a href="/abn-invoice-template/">ABN Invoice Template</a></li>
+            <li><a href="/no-gst-invoice-template/">No-GST Invoice Template</a></li>
+            <li><a href="/tax-invoice-template/">Tax Invoice Template</a></li>
+            <li><a href="/sole-trader-invoice-generator/">Sole Trader Invoice</a></li>
+            <li><a href="/tradie-invoice-template-australia/">Tradie Invoice Template</a></li>
+            <li><a href="/invoice-template-australia/">All Invoice Templates</a></li>
+          </ul></div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/blog.js?v=1" defer></script>
+</body>
+</html>

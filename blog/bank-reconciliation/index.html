@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DMRRWY61N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7DMRRWY61N');
+  </script>
+  <title>Bank Reconciliation | Step-by-Step Guide + AUD Example | Invoice-Generator.com.au</title>
+  <meta name="description" content="Bank reconciliation for Australian small business: match payments to invoices, handle Stripe fee netting, PayID references and GST, with a worked example.">
+  <link rel="canonical" href="https://invoice-generator.com.au/blog/bank-reconciliation/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css?v=6">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://invoice-generator.com.au/blog/bank-reconciliation/">
+  <meta property="og:title" content="Bank Reconciliation: How to Match Payments to Invoices">
+  <meta property="og:description" content="A repeatable monthly routine for matching bank deposits to invoices, recording card fees and GST correctly, and dealing with unmatched payments.">
+  <meta property="og:site_name" content="Invoice-Generator.com.au">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Bank Reconciliation: How to Match Payments to Invoices (Australian Guide)",
+  "description": "Bank reconciliation for Australian small business: match payments to invoices, handle Stripe fee netting, PayID references and GST, with a worked example.",
+  "datePublished": "2026-10-24",
+  "dateModified": "2026-10-24",
+  "author": {
+    "@type": "Person",
+    "name": "Dyllan Vosloo"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Invoice-Generator.com.au",
+    "url": "https://invoice-generator.com.au/"
+  },
+  "mainEntityOfPage": "https://invoice-generator.com.au/blog/bank-reconciliation/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How often should a small business do a bank reconciliation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At least monthly, and always before you lodge a BAS. Businesses with many transactions, or that take card payments through Stripe or Square, often reconcile weekly so problems such as missing or duplicate payments are caught while they are still easy to fix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between bank reconciliation and payment reconciliation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bank reconciliation checks that your bank statement and your accounting records agree, covering every deposit and withdrawal. Payment reconciliation focuses on money coming in, matching each customer payment to the invoice it pays. Matching payments to invoices is also called cash application."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record a Stripe or Square payout that is less than the invoice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record the invoice as paid in full at its gross amount, then record the processing fee as a separate expense. If you are registered for GST, split the fee into the ex-GST amount and the GST credit using the provider's tax invoice or fee report. The net payout then matches what landed in your bank."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do with a payment I cannot match to an invoice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record it in a holding or suspense account rather than guessing which invoice it pays. Check the amount against open invoices, look at the payer name, then contact the likely client to confirm. If it turns out to be a duplicate or an overpayment, refund it or issue a credit note."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I do a bank reconciliation in Excel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Put your bank transactions on one sheet and your invoices on another, pull the invoice number out of each bank description, then use XLOOKUP and SUMIFS to match payments and calculate the balance owing on each invoice. Anything that returns no match goes on your follow-up list."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/" aria-label="Invoice-Generator.com.au home">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="3" y="1.5" width="20" height="23" rx="3" fill="#10715a"/><rect x="7" y="7" width="12" height="2" rx="1" fill="#fff"/><rect x="7" y="11.5" width="12" height="2" rx="1" fill="#fff" opacity="0.7"/><rect x="7" y="16" width="7" height="2" rx="1" fill="#fff" opacity="0.7"/></svg>
+        invoice-generator<span class="tld">.com.au</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/">Invoice Generator</a>
+        <a href="/invoice-generator-australia/">Australian Tax Invoice</a>
+        <a href="/blog/" class="active">Blog</a>
+        <a href="/about/">About</a>
+        <a href="/invoicing-australia/">Guides &amp; Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="post-header">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> → <a href="/blog/">Blog</a> → Bank reconciliation</nav>
+    <span class="pc-tag">Practical guide</span>
+    <h1>Bank Reconciliation: How to Match Payments to Invoices (Australian Guide)</h1>
+    <div class="post-byline">
+      <span class="post-avatar" aria-hidden="true">IG</span>
+      <div class="pb-text">
+        <span class="pb-author">Dyllan Vosloo, Founder</span>
+        <span class="pb-meta">24 October 2026 &middot; 11 min read</span>
+      </div>
+    </div>
+  </div>
+
+  <article class="content article">
+    <p class="lead">Bank reconciliation is checking that every deposit and withdrawal on your bank statement matches a record in your books, and that the two balances agree at a set date. For a business that invoices, the core of it is matching each payment to the invoice it pays, recording card processing fees separately from the sale, and following up anything left unmatched. Do it at least monthly and always before you lodge a BAS, because an unmatched payment usually means either an invoice is still unpaid or your GST figures are wrong.</p>
+
+    <div class="callout"><p><strong>Most matching problems start on the invoice.</strong> Ask clients to use the invoice number as their payment reference, and show your PayID and BSB clearly. Our guide to <a href="/blog/bank-details-on-invoice/">bank details on an invoice</a> has a layout you can copy, and the free <a href="/invoice-generator-australia/">Australian invoice generator</a> numbers each invoice for you.</p></div>
+
+    <h2>What is bank reconciliation?</h2>
+    <p>Bank reconciliation compares your bank statement with your accounting records for the same period and explains every difference. When it is done, the balance in your books equals the balance at the bank, after allowing for items still in transit. Three related terms describe slices of the same job.</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>Term</th><th>What it checks</th><th>Question it answers</th></tr></thead>
+        <tbody>
+          <tr><td>Bank reconciliation</td><td>Every bank transaction, in and out, against your books</td><td>Do my records and my bank agree?</td></tr>
+          <tr><td>Payment reconciliation</td><td>Customer payments against invoices and processor reports</td><td>Has every invoice been paid, in full, once?</td></tr>
+          <tr><td>Cash application</td><td>Each individual payment against a specific invoice</td><td>Which invoice does this deposit pay?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>For most sole traders and small businesses, all three happen in one sitting: you go down the bank statement line by line and match, record or query each item.</p>
+
+    <h2>Why does bank reconciliation matter for an Australian business?</h2>
+    <p>Reconciling catches unpaid invoices, duplicate payments, missed expenses and fraud while they are recent enough to fix. It also keeps your BAS accurate, because the GST you report depends on income and expenses that only reconciled books get right.</p>
+    <ul>
+      <li><strong>Unpaid invoices surface early.</strong> If an invoice was due on the 14th and nothing matching it has arrived, you can chase on the 15th instead of finding out at the end of the quarter.</li>
+      <li><strong>GST credits on fees get claimed.</strong> Card processing fees are a business expense with GST in them. If you only record the net payout, you understate both income and expenses.</li>
+      <li><strong>Payment-redirection scams show up.</strong> A client who says they paid but whose money is not in your account may have been sent fake bank details. Reconciling quickly gives the client's bank the best chance of recovering the money.</li>
+      <li><strong>Records hold up.</strong> The ATO requires most business records to be kept for five years. A monthly reconciliation file with notes on how each odd item was resolved is the evidence you want if anything is questioned. See the ATO's <a href="https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business/overview-of-record-keeping-rules-for-business" target="_blank" rel="noopener">record-keeping rules</a>.</li>
+    </ul>
+
+    <h2>How to reconcile payments to invoices: step by step</h2>
+    <p>Work through the bank statement in date order, match each deposit to an invoice or other income, record anything not yet in your books, and finish by checking that the adjusted balances agree. Seven steps cover it.</p>
+    <ol>
+      <li><strong>Pick the period and gather the documents.</strong> Bank statement (or a CSV export), your list of invoices with their status, and payout reports from Stripe, Square or PayPal for the same dates.</li>
+      <li><strong>Start from a reconciled opening balance.</strong> Your book balance at the start of the period should equal last period's reconciled closing balance. If it does not, fix last month first.</li>
+      <li><strong>Match deposits with a clear reference.</strong> Any deposit whose description contains an invoice number and the right amount gets marked as paid against that invoice.</li>
+      <li><strong>Break down processor payouts.</strong> Use the provider's payout report to split each payout into the individual sales it contains, minus fees and refunds. Match each sale to its invoice.</li>
+      <li><strong>Investigate the rest.</strong> Match by payer name and amount, look for part-payments and combined payments, and put genuinely unidentified money in a holding account.</li>
+      <li><strong>Record outgoings.</strong> Check each withdrawal against a supplier bill or expense record, and enter bank fees, merchant fees and direct debits you have not recorded yet.</li>
+      <li><strong>Agree the balances.</strong> Bank closing balance, plus deposits you have recorded that have not cleared yet, minus payments you have recorded that have not cleared yet, should equal your book balance. Any remaining difference is an error to find, not a figure to plug.</li>
+    </ol>
+
+    <h2>How do you match payments when the reference is missing?</h2>
+    <p>Match on the strongest evidence available: invoice number first, then exact amount plus payer name, then amount and date against open invoices for that client. If two open invoices could fit, do not guess. Ask the client which one they paid.</p>
+    <p>Reference quality depends partly on how the client pays. When both banks support Osko, the payment description can be up to 280 characters, so an invoice number and business name fit easily. Older-style BSB transfers often carry a much shorter reference, and some banks cut it off. That is why a short, consistent format such as <code>INV-1042</code> works better than a long description. Our guide to <a href="/blog/how-to-number-invoices/">numbering invoices</a> covers formats that survive truncation.</p>
+    <p>Common patterns and what to do with them:</p>
+    <ul>
+      <li><strong>Payer name only:</strong> match by amount against that client's open invoices, then confirm by email.</li>
+      <li><strong>One payment for several invoices:</strong> split it across the invoices it covers, oldest first unless the client says otherwise.</li>
+      <li><strong>Part-payment:</strong> apply it to the invoice and leave the balance open. Send a <a href="/blog/statement-of-account/">statement of account</a> showing what remains.</li>
+      <li><strong>Short by exactly the GST:</strong> the client paid the subtotal and missed the 10% GST line. Ask for the difference; do not reissue the invoice.</li>
+      <li><strong>Duplicate or overpayment:</strong> refund it or issue a <a href="/blog/credit-note-australia/">credit note</a> against a future invoice, and record what you did.</li>
+    </ul>
+
+    <h2>How do you reconcile Stripe and Square payouts (gross vs net)?</h2>
+    <p>Card processors pay you the net amount: the sale minus their fee, often with several sales bundled into one payout. Record each invoice as paid at the full gross amount, record the fee as a separate expense, and the payout then matches what landed in your bank. Never record the net payout as the sale.</p>
+    <p>Example: invoice INV-1042 is for $1,100 including $100 GST, and the client pays by card through Stripe. As at October 2026, Stripe's published rate for domestic cards in Australia is 1.65% + 30c, and Stripe says its fees include GST (check the current figure on <a href="https://stripe.com/au/pricing" target="_blank" rel="noopener">Stripe's Australian pricing page</a>).</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>INV-1042 paid by card</th><th>AUD</th></tr></thead>
+        <tbody>
+          <tr><td>Invoice total paid by client (incl. $100.00 GST)</td><td>$1,100.00</td></tr>
+          <tr><td>Stripe fee: $1,100 × 1.65% + $0.30</td><td>−$18.45</td></tr>
+          <tr><td><strong>Payout to your bank</strong></td><td><strong>$1,081.55</strong></td></tr>
+          <tr><td>Fee split: expense ex GST ($18.45 ÷ 1.1)</td><td>$16.77</td></tr>
+          <tr><td>Fee split: GST credit ($18.45 ÷ 11)</td><td>$1.68</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>In your books: INV-1042 is paid in full at $1,100, your sales include $100 of GST payable, merchant fees go up by $16.77, and you have a $1.68 GST credit if you are registered and hold the provider's tax invoice or fee statement. Square, for example, provides a monthly tax invoice for its fees in the Square Dashboard. Payouts that bundle several sales work the same way: list each sale, subtract the total fees and any refunds, and check that the result equals the deposit.</p>
+    <p>Payouts also lag the sale. A card payment taken on Friday 31 October may not reach your account until the following week, so it sits as "money in transit" at month end. That is normal; note it and it will clear next period.</p>
+
+    <h2>A worked bank reconciliation example</h2>
+    <p>Here is a month of incoming payments for a marketing consultant with seven deposits and seven open invoices at the start of October 2026. Five deposits matched an invoice, one was a duplicate and one could not be identified.</p>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th>Bank line (October 2026)</th><th>Amount</th><th>Matched to</th><th>Outcome</th></tr></thead>
+        <tbody>
+          <tr><td>3 Oct, Osko "INV-1038 Harbour Dental"</td><td>$2,200.00</td><td>INV-1038 ($2,200)</td><td>Paid in full</td></tr>
+          <tr><td>7 Oct, transfer "HARBOURDENT"</td><td>$1,650.00</td><td>INV-1040 ($1,650), only open invoice at that amount</td><td>Paid; confirmed by email</td></tr>
+          <tr><td>10 Oct, Stripe payout</td><td>$1,081.55</td><td>INV-1042 ($1,100) less $18.45 fee</td><td>Paid; fee recorded separately</td></tr>
+          <tr><td>15 Oct, transfer "J SMITH"</td><td>$500.00</td><td>INV-1036 ($1,320)</td><td>Part paid; $820 still owing</td></tr>
+          <tr><td>21 Oct, transfer "INV-1041"</td><td>$1,000.00</td><td>INV-1041 ($1,100 incl. GST)</td><td>Short $100: client paid the subtotal without GST</td></tr>
+          <tr><td>28 Oct, transfer "PAYMENT"</td><td>$3,300.00</td><td>No open invoice at this amount</td><td>Unidentified; held in suspense</td></tr>
+          <tr><td>30 Oct, Osko "INV-1038"</td><td>$2,200.00</td><td>INV-1038, already paid</td><td>Duplicate; refund or credit</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two invoices that had no deposit at all, INV-1039 ($880) and INV-1043 ($1,540), stay open on the receivables list. The follow-up list for the month is: chase $820 on INV-1036, ask for the missing $100 GST on INV-1041, identify the $3,300, refund or credit the duplicate $2,200, and remind the clients on INV-1039 and INV-1043. An <a href="/blog/aged-receivables-report/">aged receivables report</a> keeps that list in order of urgency.</p>
+    <p>To finish, agree the balances. Say the bank statement shows $18,430.55 at 31 October. A $640 Square payout recorded in the books is still in transit, and a $1,200 supplier payment scheduled on the 31st has not cleared. $18,430.55 + $640.00 − $1,200.00 = $17,870.55, which should match the cash balance in your books. If it does not, the difference is usually a missed bank fee, a typo or a transaction entered twice.</p>
+
+    <h2>What do you do with unmatched payments?</h2>
+    <p>Put unmatched money in a holding (suspense) account, never against a random invoice. Then work outwards: check the amount against every open invoice, check the payer name against your client list, and look at the date against recent quotes or deposits you requested.</p>
+    <p>If you still cannot identify it after a few days, contact the most likely client and ask, or ask your bank for any further detail on the payer. Do not spend it. Money paid to you by mistake may have to be returned, and an unexplained deposit sitting in your income can also distort your BAS. Once you know what it is, move it out of suspense and note how you resolved it.</p>
+    <p>The reverse problem, where a client insists they paid and nothing has arrived, deserves a fast response. Check the account details they used against your invoice. If they do not match, the client may have received a fake invoice or a spoofed email, and they should contact their bank immediately.</p>
+
+    <h2>How to do a bank reconciliation in Excel</h2>
+    <p>Excel or Google Sheets works well for up to a few dozen payments a month. Use one sheet for bank transactions and one for invoices, pull the invoice number out of each bank description, and let formulas match and total the payments.</p>
+    <ul>
+      <li><strong>Bank sheet columns:</strong> A Date, B Description, C Amount, D Invoice no. In D2, extract a reference such as INV-1042: <code>=IFERROR(MID(B2,SEARCH("INV-",B2),8),"")</code></li>
+      <li><strong>Check it exists:</strong> in E2, <code>=IF(D2="","No ref",XLOOKUP(D2,Invoices!A:A,Invoices!B:B,"Not found"))</code> returns the client name or flags the line.</li>
+      <li><strong>Invoices sheet columns:</strong> A Invoice no, B Client, C Total incl. GST, D Paid, E Balance, F Status. In D2, <code>=SUMIFS(Bank!C:C,Bank!D:D,A2)</code>. In E2, <code>=C2-D2</code>.</li>
+      <li><strong>Status:</strong> in F2, <code>=IF(E2=0,"Paid",IF(E2&lt;0,"Overpaid",IF(D2&gt;0,"Part paid","Unpaid")))</code></li>
+    </ul>
+    <p>For Stripe or Square, enter the gross sale against the invoice and add the fee as a separate negative line on the bank sheet so the bank sheet total still equals the deposit. Sort by status at month end and you have your follow-up list.</p>
+
+    <h2>How often should you reconcile, and how does it tie to your BAS?</h2>
+    <p>Reconcile at least monthly, and always before lodging a BAS. Quarterly BAS lodgers have deadlines of 28 October, 28 February, 28 April and 28 July (see the ATO's <a href="https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/business-activity-statements-bas/due-dates-for-lodging-and-paying-your-bas" target="_blank" rel="noopener">BAS due dates</a>), so three monthly reconciliations mean the quarter is already clean when the BAS is due.</p>
+    <p>Before lodging, check three things: total sales (G1) agree with your reconciled invoices for the period, GST on sales is one-eleventh of GST-inclusive taxable sales, and GST credits include the GST on merchant and bank fees you have tax invoices for. If you report GST on a cash basis, only invoices actually paid in the quarter count, which makes the reconciliation itself the source of your sales figure.</p>
+    <p>If keeping track of who has paid is the part that keeps slipping, <a href="https://invoicesonic.com/?utm_source=invoice-generator.com.au&amp;utm_medium=referral&amp;utm_campaign=blog-bank-reconciliation-midpost" target="_blank" rel="noopener">InvoiceSonic</a> sends automatic payment reminders at 7, 14 and 30 days after the due date, so an unpaid invoice gets followed up without waiting for your month-end reconciliation.</p>
+
+    <p class="fineprint">This article is general information, not tax, accounting or financial advice. Fees and examples are illustrative and were checked as at October 2026. For guidance specific to your situation, see the <a href="https://www.ato.gov.au/" target="_blank" rel="noopener">ATO</a> and <a href="https://business.gov.au/" target="_blank" rel="noopener">business.gov.au</a>, or speak to a registered tax or BAS agent.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>How often should a small business do a bank reconciliation?</summary><p>At least monthly, and always before you lodge a BAS. Businesses with many transactions, or that take card payments through Stripe or Square, often reconcile weekly so problems such as missing or duplicate payments are caught while they are still easy to fix.</p></details>
+      <details><summary>What is the difference between bank reconciliation and payment reconciliation?</summary><p>Bank reconciliation checks that your bank statement and your accounting records agree, covering every deposit and withdrawal. Payment reconciliation focuses on money coming in, matching each customer payment to the invoice it pays. Matching payments to invoices is also called cash application.</p></details>
+      <details><summary>How do I record a Stripe or Square payout that is less than the invoice?</summary><p>Record the invoice as paid in full at its gross amount, then record the processing fee as a separate expense. If you are registered for GST, split the fee into the ex-GST amount and the GST credit using the provider's tax invoice or fee report. The net payout then matches what landed in your bank.</p></details>
+      <details><summary>What should I do with a payment I cannot match to an invoice?</summary><p>Record it in a holding or suspense account rather than guessing which invoice it pays. Check the amount against open invoices, look at the payer name, then contact the likely client to confirm. If it turns out to be a duplicate or an overpayment, refund it or issue a credit note.</p></details>
+      <details><summary>Can I do a bank reconciliation in Excel?</summary><p>Yes. Put your bank transactions on one sheet and your invoices on another, pull the invoice number out of each bank description, then use XLOOKUP and SUMIFS to match payments and calculate the balance owing on each invoice. Anything that returns no match goes on your follow-up list.</p></details>
+    </div>
+
+    <div class="cta-band">
+      <h2>Make every payment easy to match</h2>
+      <p>Unique invoice numbers, a clear due date and your PayID or BSB with a reference instruction. Free, no signup, PDF in under a minute.</p>
+      <a class="btn btn-primary" href="/invoice-generator-australia/" style="text-decoration:none; display:inline-flex; width:auto; padding:14px 34px;">Open the Australian invoice generator</a>
+    </div>
+  </article>
+
+  <nav class="post-nav" aria-label="More posts">
+    <a href="/blog/">← All posts</a>
+    <a href="/blog/accept-online-payments-australia/">Next: Accept online payments in Australia →</a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div>
+        <a class="brand" href="/">invoice-generator<span class="tld">.com.au</span></a>
+        <p class="fineprint">The free invoice generator that respects your time and your data. No signup, no watermarks, no ads — your invoice data never leaves your browser.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Tools</h3>
+          <ul>
+            <li><a href="/">Invoice Generator</a></li>
+            <li><a href="/invoice-generator-australia/">Invoice Generator Australia</a></li>
+            <li><a href="/gst-calculator/">GST Calculator</a></li>
+            <li><a href="/quote-generator/">Quote Generator</a></li>
+            <li><a href="/receipt-generator/">Receipt Generator</a></li>
+            <li><a href="https://invoicesonic.com/?utm_source=invoice-generator.com.au&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="noopener">InvoiceSonic — invoicing app</a></li>
+          </ul>
+        </div>
+        <div><h3>Templates</h3><ul>
+            <li><a href="/abn-invoice-template/">ABN Invoice Template</a></li>
+            <li><a href="/no-gst-invoice-template/">No-GST Invoice Template</a></li>
+            <li><a href="/tax-invoice-template/">Tax Invoice Template</a></li>
+            <li><a href="/sole-trader-invoice-generator/">Sole Trader Invoice</a></li>
+            <li><a href="/tradie-invoice-template-australia/">Tradie Invoice Template</a></li>
+            <li><a href="/invoice-template-australia/">All Invoice Templates</a></li>
+          </ul></div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/blog.js?v=1" defer></script>
+</body>
+</html>
