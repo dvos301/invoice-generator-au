@@ -1,0 +1,21 @@
+{
+  "slug": "payment-reminder-email",
+  "title": "Payment Reminder Email Templates | 6 Copy-and-Paste Emails + SMS | Invoice-Generator.com.au",
+  "meta": "Payment reminder email templates for Australian businesses: 6 copy-and-paste emails from 3 days before due to final notice, subject lines, SMS versions and when to send each.",
+  "h1": "Payment Reminder Email Templates: 6 Emails to Copy, From Friendly to Final Notice",
+  "crumb": "Payment reminder email templates",
+  "tag": "Getting paid",
+  "faq": [
+    ["How do you politely remind someone to pay an invoice?", "Keep it short, assume it was missed rather than ignored, and make paying easy. Name the invoice number, amount and due date, attach the invoice again, and include your bank details or a payment link. For example: 'Just a reminder that invoice INV-0142 for $1,320.00 was due on 13 November. I've attached it again in case it went astray.'"],
+    ["When should I send a payment reminder?", "A good default is a heads-up 3 days before the due date, a reminder on the due date, then follow-ups at 7, 14 and 30 days overdue. Pick up the phone at around 14 days if emails haven't worked."],
+    ["What should the subject line of a payment reminder say?", "Put the invoice number, amount and status in the subject, such as 'Invoice INV-0142 for $1,320.00 – now 7 days overdue'. Accounts teams search their inbox by invoice number, so it should always be there."],
+    ["Can I add a late fee to a payment reminder?", "Only if late fees were in the terms the customer agreed to before the work started, such as on your quote or invoice. You can't add a new fee in a reminder. If your terms allow it, mention the amount and when it applies."],
+    ["How many payment reminders should I send before taking action?", "Usually four or five over about 30 days: before due, on the due date, then at 7, 14 and 30 days overdue, with a phone call along the way. After a final notice with a firm date, move to a letter of demand."],
+    ["Are there rules on how often I can contact a customer about a debt?", "For debts owed by individual consumers, the ACCC and ASIC debt collection guideline says to contact them no more than 3 times a week or 10 times a month, and only at reasonable hours (7:30am to 9pm on weekdays, 9am to 9pm on weekends). Harassment and coercion are against the law whether the customer is a person or a business."]
+  ],
+  "cta_h": "Make an invoice that's easy to pay",
+  "cta_p": "Clear due dates and bank details get you paid without reminders. Create a free invoice in under a minute, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/how-to-chase-overdue-invoices-australia/", "How to chase overdue invoices"]
+}

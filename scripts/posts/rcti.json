@@ -1,0 +1,21 @@
+{
+  "slug": "recipient-created-tax-invoice",
+  "title": "Recipient Created Tax Invoice (RCTI) | ATO Rules + Free Template | Invoice-Generator.com.au",
+  "meta": "Recipient created tax invoice (RCTI) rules from the ATO's 2023 determination: who can issue one, the written agreement, the 28-day rule, a worked example and a template.",
+  "h1": "Recipient Created Tax Invoice (RCTI): ATO Rules, Agreement and Template",
+  "crumb": "Recipient created tax invoice",
+  "tag": "Australia · GST",
+  "faq": [
+    ["What is a recipient created tax invoice?", "A recipient created tax invoice (RCTI) is a tax invoice issued by the buyer instead of the seller. The buyer works out the amount, issues the RCTI to the supplier, and claims GST credits from it. It is only allowed when both parties are registered for GST and meet the ATO's RCTI determination."],
+    ["Who can issue an RCTI in Australia?", "Under the 2023 RCTI determination, a buyer can issue an RCTI if it is a government related entity, a large business entity with GST turnover at or above the $20 million tax period turnover threshold, or any GST-registered business that determines the value of the supply. Both parties must be GST-registered and have a written agreement."],
+    ["Can a supplier issue a tax invoice if there is an RCTI agreement?", "No. The written RCTI agreement must include a condition that the supplier will not issue tax invoices for the supplies it covers. If both parties issued tax invoices, GST could be claimed twice."],
+    ["How long do I have to give the supplier an RCTI?", "Within 28 days of the supply being made, or within 28 days of the date you determine the value of the supply if you work out the value after the supply is made."],
+    ["How long must RCTIs be kept?", "The recipient must keep the original RCTI or a copy for five years. The supplier should keep the copies it receives as its sales records for the same period."],
+    ["Can I issue an RCTI to a supplier who is not registered for GST?", "No. If the supplier is not registered for GST when the RCTI is issued, the document is not a valid RCTI and you cannot claim GST credits from it. Check the supplier on ABN Lookup before the first RCTI and periodically after that."]
+  ],
+  "cta_h": "Supplying under an RCTI? Invoice everything else properly",
+  "cta_p": "Work that falls outside your RCTI agreement still needs a normal tax invoice from you. Make one free in under a minute, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/tpar-taxable-payments-annual-report/", "TPAR: who must lodge and how"]
+}

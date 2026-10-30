@@ -1,0 +1,21 @@
+{
+  "slug": "how-to-send-an-invoice",
+  "title": "How to Send an Invoice | Email Template + 7-Step Checklist | Invoice-Generator.com.au",
+  "meta": "How to send an invoice in Australia: a 7-step checklist, an email template to copy, subject lines, file naming, and when to use email, SMS, eInvoicing or post.",
+  "h1": "How to Send an Invoice: Checklist, Email Template and the Best Way to Send It",
+  "crumb": "How to send an invoice",
+  "tag": "Invoicing basics",
+  "faq": [
+    ["What is the best way to send an invoice?", "For most Australian small businesses, email with a PDF attached is the best way. It's instant, it's a valid tax invoice if it shows the required details, and it creates a dated record. Large customers and government may prefer eInvoicing through Peppol."],
+    ["What do I write in an email when sending an invoice?", "Keep it to a few lines: what the invoice is for, the invoice number, the amount, the due date and how to pay. For example: 'Please find attached invoice INV-0142 for $1,320.00 for the exhaust fan installation on 28 October. Payment is due by 13 November to BSB 000-000, account 12345678, reference INV-0142.'"],
+    ["Is an emailed invoice a valid tax invoice?", "Yes. The ATO says a tax invoice doesn't need to be on paper. An emailed PDF or other digital invoice is valid as long as it contains all the information a tax invoice requires."],
+    ["When should I send an invoice?", "As soon as the job is finished or the goods are delivered, ideally the same day. For long jobs, invoice at agreed milestones or monthly. If a GST-registered customer asks for a tax invoice, you must provide one within 28 days."],
+    ["Can I send an invoice by text message?", "Yes. You can text a link to the invoice or a PDF. It works well for household customers. Keep a copy, and make sure the invoice itself has all the details a tax invoice needs."],
+    ["Should I send an invoice as a PDF or Word document?", "Send a PDF. It can't be edited, it looks the same on every device, and it's harder to tamper with. Keep your Word or Excel version as the editable master."]
+  ],
+  "cta_h": "Create an invoice ready to send",
+  "cta_p": "Fill it in, download a PDF, attach it to your email. Free, no signup, and your data never leaves your browser.",
+  "cta_href": "/",
+  "cta_btn": "Open the free invoice generator",
+  "next": ["/blog/payment-reminder-email/", "Payment reminder email templates"]
+}

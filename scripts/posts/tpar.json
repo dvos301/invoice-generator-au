@@ -1,0 +1,21 @@
+{
+  "slug": "tpar-taxable-payments-annual-report",
+  "title": "TPAR (Taxable Payments Annual Report) | Who Must Lodge by 28 August | Invoice-Generator.com.au",
+  "meta": "TPAR explained: which businesses must lodge the taxable payments annual report, the 10% and 50% tests, what to report for each contractor, the 28 August due date and what it means if you're the contractor.",
+  "h1": "TPAR: Who Must Lodge the Taxable Payments Annual Report (and What to Report)",
+  "crumb": "TPAR",
+  "tag": "Australia · Tax",
+  "faq": [
+    ["What is a TPAR?", "A taxable payments annual report (TPAR) is an annual report to the ATO listing payments a business made to contractors for certain services: building and construction, cleaning, courier, road freight, IT, and security, investigation or surveillance. The ATO uses it to check contractors are declaring their income."],
+    ["When is the TPAR due?", "The TPAR is due by 28 August each year and covers payments made in the financial year that ended on 30 June."],
+    ["Do I need to lodge a TPAR if I'm a sole trader?", "Yes, if you meet the tests. Being a sole trader doesn't exempt you. If you run a building business, or 10% or more of your income comes from one of the other reportable services, and you paid contractors to provide those services, you must lodge."],
+    ["What if I don't need to lodge a TPAR this year?", "If you lodged before but don't need to this year, submit a TPAR non-lodgment advice so the ATO doesn't chase you for a missing report."],
+    ["Do I report payments to employees in my TPAR?", "No. Payments to employees are reported through Single Touch Payroll. The TPAR is only for contractors and subcontractors with an ABN, plus amounts withheld from contractors who didn't quote an ABN if you choose to report them there."],
+    ["Can I still lodge a TPAR on paper?", "No. The ATO stopped accepting paper TPARs after 28 August 2025. Lodge through SBR-enabled business software, Online services for business, Online services for individuals and sole traders, or your tax or BAS agent."]
+  ],
+  "cta_h": "Contractors: make invoices that match the TPAR",
+  "cta_p": "Your invoice is where your payer gets your ABN, name and address. Put them on correctly and the ATO's figures will match yours.",
+  "cta_href": "/abn-invoice-template/",
+  "cta_btn": "Use the free ABN invoice template",
+  "next": ["/blog/recipient-created-tax-invoice/", "Recipient created tax invoices (RCTI)"]
+}
