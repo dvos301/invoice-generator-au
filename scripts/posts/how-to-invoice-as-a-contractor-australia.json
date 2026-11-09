@@ -1,0 +1,42 @@
+{
+  "slug": "how-to-invoice-as-a-contractor-australia",
+  "title": "How to Invoice as a Contractor Australia | Steps, Example + Template | Invoice-Generator.com.au",
+  "meta": "How to invoice as a contractor in Australia: what to sort out first, step-by-step invoice details, a worked IT contractor example, a copy-paste template and the rules on the client's side.",
+  "h1": "How to Invoice as a Contractor in Australia: Steps, Example and Template",
+  "crumb": "How to invoice as a contractor",
+  "tag": "Invoicing basics",
+  "faq": [
+    [
+      "How do I invoice as a contractor in Australia?",
+      "Send each client an invoice with your name and ABN, a unique invoice number and date, the client's legal name and ABN, a description of the work and dates, your rate and total, GST if you are registered, the due date and your bank details. Add the client's purchase order number if they use them."
+    ],
+    [
+      "Do I need an ABN to invoice as a contractor?",
+      "In practice, yes. If you don't quote an ABN, a business paying you more than $75 excluding GST generally has to withhold tax at the top rate from your payment and send it to the ATO."
+    ],
+    [
+      "Do contractors charge GST?",
+      "Only if they are registered for GST. Registration is compulsory once GST turnover reaches $75,000, and you must register within 21 days of that. Registered contractors add 10% GST and title the document Tax invoice."
+    ],
+    [
+      "What payment terms should a contractor use?",
+      "Whatever you agree in writing before starting. Small clients often pay in 7 or 14 days. Larger businesses commonly ask for 30 days EOM, so invoice on the last business day of the month to avoid waiting an extra month."
+    ],
+    [
+      "Does my client have to pay super if I'm a contractor?",
+      "Possibly. The ATO says a contractor paid mainly for their own labour, for their time rather than a result, who cannot delegate the work, is an employee for super guarantee purposes even with an ABN."
+    ],
+    [
+      "Why hasn't my contractor invoice been paid?",
+      "The usual causes are a missing purchase order number, an invoice addressed to the wrong legal entity, bank details that don't match the client's supplier record, an unapproved timesheet, or an invoice sent to your manager instead of accounts payable."
+    ]
+  ],
+  "cta_h": "Make your contractor invoice now",
+  "cta_p": "Add your ABN, the client's PO number and your day rate, and download a professional PDF tax invoice in under a minute. Free, no signup.",
+  "cta_href": "/contractor-invoice-template-australia/",
+  "cta_btn": "Open the contractor invoice template",
+  "next": [
+    "/blog/labour-only-invoice/",
+    "Labour only invoices and the super rule"
+  ]
+}

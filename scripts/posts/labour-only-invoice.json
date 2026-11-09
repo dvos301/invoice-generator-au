@@ -1,0 +1,42 @@
+{
+  "slug": "labour-only-invoice",
+  "title": "Labour Only Invoice | Template, Example + Super Rules | Invoice-Generator.com.au",
+  "meta": "Labour only invoice template and worked example for Australian contractors, what it must include, and the ATO rule that can make a labour-only contractor an employee for super.",
+  "h1": "Labour Only Invoice: Template, Example and the Super Rule to Know",
+  "crumb": "Labour only invoice",
+  "tag": "Practical guide",
+  "faq": [
+    [
+      "What is a labour only invoice?",
+      "A labour only invoice bills a client for your time and skill with no materials, because the client supplied them. It shows your name and ABN, the date and invoice number, the job and period, hours or days at your rate, GST if you are registered, the total and how to pay."
+    ],
+    [
+      "Do I charge GST on a labour only invoice?",
+      "Only if you are registered for GST. Registration is compulsory once your GST turnover reaches $75,000. If you are registered, add 10% GST and title the document Tax invoice. If not, charge no GST and call it an invoice."
+    ],
+    [
+      "Do labour-only contractors get super?",
+      "Often. The ATO says a business that pays a contractor mainly for their labour, for their personal skills rather than a result, and where the work cannot be delegated, must treat them as an employee for super guarantee purposes. Having an ABN does not change this."
+    ],
+    [
+      "Can I add super to my invoice instead?",
+      "No. The ATO says paying an extra amount equal to the super guarantee directly to the contractor does not count as a super contribution. The client must pay it into your super fund."
+    ],
+    [
+      "What is the super guarantee rate for contractors?",
+      "The super guarantee rate is 12%. From 1 July 2026 it is calculated on qualifying earnings, which for a contractor treated as an employee is the labour part of what they are paid, excluding GST and materials."
+    ],
+    [
+      "Should I show labour and materials separately?",
+      "Yes. The ATO says labour and non-labour parts of a contract should be detailed separately. It lets the client work out super correctly and makes your invoice easier to check."
+    ]
+  ],
+  "cta_h": "Make your labour only invoice now",
+  "cta_p": "Add your hours, rate and ABN, and download a clean PDF tax invoice in under a minute. Free, no signup.",
+  "cta_href": "/contractor-invoice-template-australia/",
+  "cta_btn": "Open the contractor invoice template",
+  "next": [
+    "/blog/invoice-for-building-work/",
+    "How to invoice for building work"
+  ]
+}

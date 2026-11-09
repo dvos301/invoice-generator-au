@@ -1,0 +1,42 @@
+{
+  "slug": "30-days-eom",
+  "title": "30 Days EOM | Meaning, Due Date Examples + Wording | Invoice-Generator.com.au",
+  "meta": "30 days EOM means payment is due 30 days after the end of the invoice month. See how to work out the due date, a table of real examples and wording to copy.",
+  "h1": "30 Days EOM: What It Means and How to Work Out the Due Date",
+  "crumb": "30 days EOM",
+  "tag": "Getting paid",
+  "faq": [
+    [
+      "What does 30 days EOM mean?",
+      "30 days EOM means the invoice is due 30 days after the end of the month in which it is dated. EOM stands for end of month. An invoice dated 2 November 2026 is due 30 days after 30 November, which is 30 December 2026."
+    ],
+    [
+      "How do I calculate 30 days EOM?",
+      "Go to the last day of the month on the invoice date, then add 30 days. For an invoice dated 10 February 2027, the month ends on 28 February, so the due date is 30 March 2027. Check the weekday and print the date on the invoice."
+    ],
+    [
+      "Is 30 days EOM the same as Net 30?",
+      "No. Net 30 counts 30 days from the invoice date. 30 days EOM counts 30 days from the end of the invoice month, so the customer gets between 30 and about 61 days to pay. It is never shorter than Net 30."
+    ],
+    [
+      "Does 30 days EOM mean the end of the following month?",
+      "Some businesses use it that way, but counting exactly gives 30 days after the month end. The two usually differ by a day, and by up to three days around February. Printing the actual due date on the invoice avoids any argument."
+    ],
+    [
+      "Is 30 days EOM standard in Australia?",
+      "It is common on supplier forms and trade accounts with larger businesses, but there is no legal default. Payment terms are part of the contract, so you can offer shorter terms such as 7 or 14 days, or 14 days EOM."
+    ],
+    [
+      "When should I send an invoice on EOM terms?",
+      "On the last business day of the month the work is done. An invoice dated 30 November on 30 days EOM is due 30 December, while one dated 1 December is due 30 January."
+    ]
+  ],
+  "cta_h": "Put the exact due date on your next invoice",
+  "cta_p": "Pick your payment terms, type the due date and download a professional PDF invoice in under a minute. Free, no signup.",
+  "cta_href": "/",
+  "cta_btn": "Create a free invoice",
+  "next": [
+    "/blog/invoice-payment-terms-australia/",
+    "Invoice payment terms in Australia"
+  ]
+}

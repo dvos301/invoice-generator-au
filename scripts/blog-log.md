@@ -14,3 +14,6 @@ Format: date | slug | target keyword (AU vol / KD) | notes
 - abn withholding (290): already a section in do-i-need-an-abn-to-invoice
 - invoice finance / factoring (1,100, KD 24): lender SERP, no fit
 - more "best invoicing app for X" posts: DR90 software brands on page 1
+- invoice terms and conditions (GSC 244 impr/28d incl. "invoice terms"): AU SERP shares 5+ of top 8 with "invoice payment terms australia" (business.gov.au, sprintlaw, xero, Supplier Payment Code, wise), same cluster as the payment-terms post. 2026-11-09
+- automatic invoice reminders as a separate topic from chase-overdue-invoices-automatically: one post covers both phrasings. 2026-11-09
+- 30 days EOM calculator as a tool page: possible later; covered by the 30-days-eom post for now. 2026-11-09

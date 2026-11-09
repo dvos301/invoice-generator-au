@@ -1,0 +1,42 @@
+{
+  "slug": "chase-overdue-invoices-automatically",
+  "title": "Chase Overdue Invoices Automatically | Set Up Reminders Once | Invoice-Generator.com.au",
+  "meta": "How to chase overdue invoices automatically: the reminder schedule to use, setup steps in Xero and QuickBooks Online, a no-software method and a placeholder email template.",
+  "h1": "How to Chase Overdue Invoices Automatically",
+  "crumb": "Chase overdue invoices automatically",
+  "tag": "Getting paid",
+  "faq": [
+    [
+      "How do I chase overdue invoices automatically?",
+      "Send invoices from an app that tracks due dates, turn on its automatic reminders and set a schedule, such as 3 days before the due date, on the due date, and 7, 14 and 30 days overdue. Mark invoices paid promptly so the reminders stop."
+    ],
+    [
+      "How many automatic invoice reminders should I send?",
+      "Around five over five weeks works for most small businesses: a courtesy reminder before the due date, one on the day, then reminders at 7, 14 and 30 days overdue. Add a phone call once the second overdue reminder goes out."
+    ],
+    [
+      "Can Xero send invoice reminders automatically?",
+      "Yes. Xero's invoice reminders send emails before or after the due date. It has three default overdue reminders and you can create up to five. Reminders only go out for invoices marked as sent."
+    ],
+    [
+      "Can QuickBooks Online send automatic invoice reminders?",
+      "Yes. In Account and settings, under the Sales tab, you can turn on automatic invoice reminders and set up to three, each scheduled up to 90 days before or after the due date."
+    ],
+    [
+      "Can I automate invoice reminders without accounting software?",
+      "Partly. Save reminder emails as templates and schedule them in Gmail or Outlook when you send the invoice, with calendar events for later stages. You must cancel scheduled reminders yourself when a customer pays, so it suits low volumes."
+    ],
+    [
+      "Are there rules on how often I can chase a customer?",
+      "For individual customers, the ACCC's debt collection guidance limits phone contact to 3 calls a week or 10 a month, within set hours, and says debtors must be treated fairly. Harassment and misleading threats are against the law whoever the customer is."
+    ]
+  ],
+  "cta_h": "Send invoices that are easy to pay",
+  "cta_p": "Every reminder works better when the invoice has a clear due date and payment details. Make one free in under a minute, no signup.",
+  "cta_href": "/",
+  "cta_btn": "Create a free invoice",
+  "next": [
+    "/blog/payment-reminder-email/",
+    "Payment reminder email templates"
+  ]
+}
