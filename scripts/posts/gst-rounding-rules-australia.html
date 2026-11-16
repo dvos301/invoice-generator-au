@@ -1,0 +1,105 @@
+    <p class="lead">GST rounding rules in Australia come down to one instruction: when GST includes a fraction of a cent, round it to the nearest cent, with half a cent rounded up. On an invoice with a single taxable sale, that's all there is to it. On an invoice with several taxable sales you choose between two ATO methods, the total invoice rule and the taxable supply rule, and the two can give answers a cent or two apart. Both are correct.</p>
+
+    <div class="callout"><p><strong>Quick rule:</strong> $2.474 of GST becomes $2.47. $2.475 becomes $2.48. Decide whether you round once on the invoice total or line by line, set your software to match, and don't worry when a customer's system lands a cent away from yours.</p></div>
+
+    <h2>What are the ATO's GST rounding rules?</h2>
+    <p>The ATO's <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices" target="_blank" rel="noopener">tax invoice guidance</a> has a short section called "Rounding of GST". It says that where an amount of GST includes a fraction of a cent, special rounding rules apply:</p>
+    <ul>
+      <li><strong>One taxable sale on the invoice:</strong> round the GST to the nearest cent, rounding 0.5 cents upwards.</li>
+      <li><strong>More than one taxable sale on the invoice:</strong> use either the <strong>total invoice rule</strong> or the <strong>taxable supply rule</strong>.</li>
+    </ul>
+    <p>The same page finishes with a sentence that settles most rounding arguments: you and your customers don't need to use the same rounding rules. So if your invoice shows $2.48 of GST and your customer's accounts payable system calculates $2.49, neither of you has made a mistake.</p>
+    <p>Rounding only comes up when a price isn't a neat multiple of 10 cents before GST, or of 11 cents after it. Hourly rates like $95 rarely cause trouble. Unit prices like $4.55, quantities like 2.75 hours and percentage discounts are where the fractions of a cent appear.</p>
+
+    <h2>How does the total invoice rule work?</h2>
+    <p>Under the total invoice rule you keep the GST on each taxable sale unrounded, add those amounts together, and round once at the end. The ATO describes it as totalling and then rounding the GST for each taxable sale to the nearest cent, with 0.5 cents rounded upwards.</p>
+    <p>There's a shortcut when every taxable sale on the invoice has GST of exactly one-eleventh of its price, which is the normal case for fully taxable goods and services. Add up the GST-exclusive value of each taxable sale, calculate GST on that subtotal, and round to the nearest cent. This is what most invoice templates do: one subtotal, one GST line, one total.</p>
+    <p>Take an invoice with three taxable lines priced before GST:</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Line</th><th>Price (excl. GST)</th><th>Unrounded GST (10%)</th></tr></thead>
+      <tbody>
+        <tr><td>Cable clips, box of 50</td><td>$4.55</td><td>$0.455</td></tr>
+        <tr><td>Junction box</td><td>$12.95</td><td>$1.295</td></tr>
+        <tr><td>Conduit saddle pack</td><td>$7.25</td><td>$0.725</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>$24.75</strong></td><td><strong>$2.475</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>The unrounded GST adds up to $2.475. Half a cent rounds up, so GST on the invoice is <strong>$2.48</strong> and the total is $24.75 + $2.48 = <strong>$27.23</strong>. The shortcut gives the same answer: 10% of the $24.75 subtotal is $2.475, which rounds to $2.48.</p>
+
+    <h2>How does the taxable supply rule work?</h2>
+    <p>Under the taxable supply rule you work out the GST for each taxable sale separately. The ATO says that where the unrounded GST has more decimal places than your accounting system can record, you round up or down as appropriate. You then add the individual amounts and round that total to the nearest cent, again with 0.5 cents rounded upwards.</p>
+    <p>In practice this is "line-by-line" rounding. Most systems that use it store two decimal places per line, so each line's GST is rounded to the cent before anything is added. Using the same three lines:</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th>Line</th><th>Price (excl. GST)</th><th>Unrounded GST</th><th>GST rounded per line</th></tr></thead>
+      <tbody>
+        <tr><td>Cable clips, box of 50</td><td>$4.55</td><td>$0.455</td><td>$0.46</td></tr>
+        <tr><td>Junction box</td><td>$12.95</td><td>$1.295</td><td>$1.30</td></tr>
+        <tr><td>Conduit saddle pack</td><td>$7.25</td><td>$0.725</td><td>$0.73</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>$24.75</strong></td><td>$2.475</td><td><strong>$2.49</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>Each line happened to round up, so the GST comes to <strong>$2.49</strong> and the invoice total is <strong>$27.24</strong>. That's one cent more than the total invoice rule produced from identical prices. Over hundreds of lines the ups and downs mostly cancel out, but on any single invoice the two methods can sit a cent or two apart.</p>
+
+    <h2>Which GST rounding method should you use?</h2>
+    <p>Use whichever one your invoicing or accounting software uses, and leave it alone. The ATO accepts both, so the practical goal is that your invoice, your records and your BAS figures all come from the same calculation.</p>
+    <div class="compare-wrap"><table class="compare">
+      <thead><tr><th></th><th>Total invoice rule</th><th>Taxable supply rule</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Where rounding happens</strong></td><td>Once, on the invoice GST total</td><td>On each line, then on the total</td></tr>
+        <tr><td><strong>Invoice layout it suits</strong></td><td>Subtotal, one GST line, total</td><td>A GST column showing GST per line</td></tr>
+        <tr><td><strong>Checks by hand</strong></td><td>GST equals 10% of the taxable subtotal</td><td>GST column adds up to the GST total</td></tr>
+        <tr><td><strong>Best for</strong></td><td>Service invoices and simple templates</td><td>Retail and wholesale with per-item GST</td></tr>
+      </tbody>
+    </table></div>
+    <p>If you invoice from a template or a spreadsheet, the total invoice rule is the simpler choice, because there's only one rounding step to get right. The <a href="/tax-invoice-template/">tax invoice template</a> on this site works that way. If you show GST against every line, use the taxable supply rule so the column a customer adds up matches the total you print.</p>
+    <p>What you shouldn't do is mix them on one invoice: showing rounded GST per line and then printing a GST total calculated from the subtotal. That's how you end up with a column that adds to $2.49 above a total that says $2.48.</p>
+
+    <h2>How do you round GST on GST-inclusive prices?</h2>
+    <p>The same way, but the fraction comes from dividing by 11 instead of multiplying by 10%. The GST inside a GST-inclusive price is the price divided by 11, rounded to the nearest cent. A $25.00 item includes $25.00 ÷ 11 = $2.2727, so the GST is <strong>$2.27</strong> and the GST-exclusive amount is $25.00 − $2.27 = $22.73.</p>
+    <p>Quantities are where inclusive prices drift. Say you sell three items at $9.99 each including GST:</p>
+    <ul>
+      <li><strong>Rounding once on the total:</strong> 3 × $9.99 = $29.97, and $29.97 ÷ 11 = $2.7245, so GST is <strong>$2.72</strong>.</li>
+      <li><strong>Rounding per item:</strong> $9.99 ÷ 11 = $0.9082, which rounds to $0.91 each, and 3 × $0.91 = <strong>$2.73</strong>.</li>
+    </ul>
+    <p>The customer pays $29.97 either way. Only the split between GST and the GST-exclusive amount moves by a cent. Work out the GST first and subtract it from the total to get the GST-exclusive figure, so the two always add back to the price the customer paid. Our guide on <a href="/blog/how-to-calculate-gst/">how to calculate GST</a> has the full set of formulas, and the <a href="/gst-calculator/">GST calculator</a> does both directions for you.</p>
+
+    <h2>What does GST rounding look like on a tax invoice?</h2>
+    <p>Here's the three-line example as a finished invoice using the total invoice rule. The GST is shown once, on the taxable subtotal.</p>
+    <div class="example-invoice">
+      <p><strong>TAX INVOICE</strong> · INV-0672 · Issued Monday 16 November 2026 · Due Monday 30 November 2026</p>
+      <p><strong>From:</strong> Coastline Electrical Supplies · ABN 98 765 432 109<br><strong>To:</strong> Harbourline Constructions Pty Ltd · ABN 12 345 678 901</p>
+      <p>Cable clips, box of 50: $4.55<br>Junction box: $12.95<br>Conduit saddle pack: $7.25</p>
+      <p>Subtotal (excl. GST): $24.75<br>GST (10%): $2.48<br><strong>Total due: $27.23</strong></p>
+      <p>Pay by bank transfer: BSB 000-000 · Account 12345678 · Reference INV-0672</p>
+    </div>
+    <p>The ATO also lets you replace the GST line with the words "Total price includes GST", but only where the GST is exactly one-eleventh of the total price. On an invoice that mixes taxable and GST-free items, the tax invoice has to show which items are taxable and the amount of GST to be paid. The full checklist is in our guide to <a href="/blog/tax-invoice-requirements-australia/">tax invoice requirements</a>.</p>
+
+    <h2>Why is my invoice one cent out from my customer's records?</h2>
+    <p>Almost always because the two systems round at different points. Your template rounds once on the invoice total; their accounts payable software re-keys each line and rounds each one. Run the three-line example above through both and you get $27.23 and $27.24.</p>
+    <p>When a customer queries a one-cent difference, three things clear it up:</p>
+    <ol>
+      <li><strong>Point to the invoice total.</strong> The amount payable is the total on the tax invoice you issued. Ask them to pay that figure.</li>
+      <li><strong>Explain the method.</strong> One line does it: "GST on this invoice is calculated on the taxable subtotal and rounded once, which the ATO allows."</li>
+      <li><strong>Don't reissue for a cent.</strong> A corrected invoice or a <a href="/blog/credit-note-australia/">credit note</a> for $0.01 creates more paperwork than the difference is worth, and there was no error to correct.</li>
+    </ol>
+    <p>If a customer short-pays by a cent, most businesses write the cent off as a rounding adjustment instead of chasing it.</p>
+
+    <h2>How do you round GST correctly in a spreadsheet?</h2>
+    <p>Round explicitly, in one place. Spreadsheets carry many more decimal places than they display, so a cell that shows $2.48 may hold 2.475, and a column of those can add up to a figure that looks a cent wrong.</p>
+    <ul>
+      <li><strong>Total invoice rule:</strong> <code>=ROUND(SUM(B2:B10)*0.1,2)</code> gives the GST on a column of GST-exclusive taxable amounts.</li>
+      <li><strong>Taxable supply rule:</strong> put <code>=ROUND(B2*0.1,2)</code> on every line and sum that column.</li>
+      <li><strong>GST inside an inclusive total:</strong> <code>=ROUND(B2/11,2)</code>.</li>
+    </ul>
+    <p>The ROUND function in Excel and Google Sheets rounds a 5 upwards for positive amounts, which matches the ATO's "0.5 cents upwards" wording. Formatting a cell to two decimal places doesn't round the value, it only hides the extra digits, so always wrap the calculation in ROUND. If you'd rather skip the formulas, invoicing apps such as <a href="https://invoicesonic.com/?utm_source=invoice-generator.com.au&amp;utm_medium=referral&amp;utm_campaign=blog-gst-rounding-rules-australia-midpost" target="_blank" rel="noopener">InvoiceSonic</a> work out and round the GST for you on every invoice.</p>
+
+    <h2>Common GST rounding mistakes</h2>
+    <ul>
+      <li><strong>Rounding down by default.</strong> Truncating $2.475 to $2.47 under-reports GST. Half a cent rounds up.</li>
+      <li><strong>Rounding the price as well as the GST.</strong> Round the GST amount to the cent. Don't round unit prices before you multiply by the quantity.</li>
+      <li><strong>Mixing methods on one invoice,</strong> so the per-line GST column doesn't add up to the GST total.</li>
+      <li><strong>Calculating GST on GST-free lines.</strong> Only taxable sales go into the GST calculation. If you're not sure which lines carry GST, start with <a href="/blog/do-i-add-gst-to-my-invoice/">whether to add GST to your invoice</a>.</li>
+      <li><strong>Working out the GST-exclusive amount by dividing by 1.1</strong> and the GST by dividing by 11, then finding they don't add to the total. Calculate one and subtract.</li>
+      <li><strong>Reissuing invoices over a cent.</strong> A different rounding method on the customer's side isn't an error.</li>
+    </ul>
+    <p>None of this applies until you're registered for GST. If you're not sure whether you need to be, check the <a href="/blog/gst-registration-threshold-australia/">GST registration threshold</a> first, then come back to the rounding once you're charging it.</p>

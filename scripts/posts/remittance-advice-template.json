@@ -1,0 +1,21 @@
+{
+  "slug": "remittance-advice-template",
+  "title": "Remittance Advice Template | Free Wording + Example | Invoice-Generator.com.au",
+  "meta": "Remittance advice template to copy and paste, with a worked Australian example covering three invoices and a credit note, an email version, and what suppliers should check.",
+  "h1": "Remittance Advice Template: Free Wording, Example and What to Include",
+  "crumb": "Remittance advice template",
+  "tag": "Getting paid",
+  "faq": [
+    ["What is a remittance advice?", "A remittance advice is a short note a customer sends to a supplier to say a payment has been made. It lists the payment date, the amount, the payment method and the invoice numbers the money covers, so the supplier can match the deposit to the right invoices."],
+    ["Who sends a remittance advice, the customer or the supplier?", "The customer, meaning whoever is paying the invoice. The supplier sends the invoice before payment and a receipt after payment arrives. The remittance advice travels the other way, from payer to supplier, at the time the payment is made."],
+    ["Is a remittance advice proof of payment?", "No. It shows that the payer says a payment was sent, not that the money has arrived. Suppliers should check their bank account for the cleared deposit before marking the invoice paid or releasing goods."],
+    ["What is the difference between a remittance advice and a receipt?", "A remittance advice is sent by the payer to say a payment has been made. A receipt is issued by the supplier to confirm the payment was received. One payment can produce both documents."],
+    ["What should a remittance advice include?", "The payer's name and ABN, the supplier's name, the payment date, the amount paid, the payment method and reference, and a line for each invoice or credit note covered with its number and amount. Add a contact for queries."],
+    ["How long should I keep remittance advices?", "The ATO says you need to keep most business records for 5 years. File each remittance advice with the invoice and bank record it relates to so the payment trail is easy to follow."]
+  ],
+  "cta_h": "Send invoices that are easy to pay and easy to match",
+  "cta_p": "A clear invoice number and payment reference is what makes remittance advices work. Create one free in under a minute, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/statement-of-account/", "Statement of account: template and example"]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "invoicing-overseas-clients-australia",
+  "title": "Invoicing Overseas Clients | GST + Currency Rules | Invoice-Generator.com.au",
+  "meta": "Invoicing overseas clients from Australia: when exports are GST-free, why they still count towards the $75,000 threshold, invoicing in foreign currency and a USD example.",
+  "h1": "Invoicing Overseas Clients From Australia: GST, Currency and a Worked Example",
+  "crumb": "Invoicing overseas clients",
+  "tag": "Australia · GST",
+  "faq": [
+    ["Do I charge GST when invoicing overseas clients?", "Usually not. The ATO says exports of goods and services from Australia are generally GST-free. A service is GST-free if the recipient is outside Australia and the use of the service is outside Australia. A service provided in Australia is not GST-free, even if the client paying for it is overseas."],
+    ["Do overseas sales count towards the $75,000 GST threshold?", "Yes. The ATO says that when you calculate your GST turnover you need to include export sales connected with Australia, even though they are GST-free. Its example is a seller with $50,000 of Australian sales and $50,000 of overseas sales, who must register."],
+    ["Can I invoice an overseas client in US dollars?", "Yes. You can invoice in any currency you and the client agree on. State the currency clearly on every amount, and convert the income to Australian dollars for your own tax records."],
+    ["What exchange rate do I use for foreign income?", "The ATO says foreign income must be translated to Australian dollars, generally at the exchange rate prevailing at the time of the transaction or at an average rate. The ATO has used Reserve Bank of Australia exchange rates since 1 January 2020."],
+    ["What goes on a tax invoice in a foreign currency?", "If the sale is taxable, GSTR 2001/2 says the tax invoice must either include the GST payable in Australian currency, or show it in foreign currency with enough information to work it out in Australian currency, such as the conversion rate used."],
+    ["When are exported goods GST-free?", "Exported goods are GST-free if the supplier exports them from Australia within 60 days of receiving any payment for the goods or issuing an invoice for them, whichever occurs first."]
+  ],
+  "cta_h": "Invoice an overseas client in their currency",
+  "cta_p": "The free invoice generator supports 15+ currencies and a tax label you can rename or set to zero. No signup needed.",
+  "cta_href": "/",
+  "cta_btn": "Open the invoice generator",
+  "next": ["/blog/commercial-invoice-australia/", "Commercial invoices for exporting goods"]
+}

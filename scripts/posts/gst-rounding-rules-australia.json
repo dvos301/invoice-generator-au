@@ -1,0 +1,21 @@
+{
+  "slug": "gst-rounding-rules-australia",
+  "title": "GST Rounding Rules Australia | ATO Methods + Examples | Invoice-Generator.com.au",
+  "meta": "GST rounding rules in Australia explained: round to the nearest cent with half a cent up, the total invoice rule vs the taxable supply rule, and why invoices differ by 1 cent.",
+  "h1": "GST Rounding Rules in Australia: The ATO's Two Methods, With Examples",
+  "crumb": "GST rounding rules",
+  "tag": "Australia · GST",
+  "faq": [
+    ["What are the GST rounding rules in Australia?", "When GST includes a fraction of a cent, round it to the nearest cent, with 0.5 of a cent rounded up. For an invoice with more than one taxable sale, the ATO allows two methods: the total invoice rule and the taxable supply rule."],
+    ["Do you round GST up or down?", "To the nearest cent. Anything below half a cent rounds down and half a cent or more rounds up, so $2.474 becomes $2.47 and $2.475 becomes $2.48."],
+    ["What is the total invoice rule for GST?", "Under the total invoice rule you add up the unrounded GST for every taxable sale on the invoice and round the total once. If every taxable sale has GST of exactly one-eleventh of the price, you can instead add the GST-exclusive values, work out GST on that sum and round once."],
+    ["What is the taxable supply rule for GST?", "Under the taxable supply rule you work out GST for each individual taxable sale, rounding each one if your accounting system can't record all the decimal places, then add the amounts and round the total to the nearest cent."],
+    ["Why is my GST one cent different from my customer's calculation?", "Usually because you and your customer rounded at different points. Rounding each line and rounding the invoice total can differ by a cent or more. The ATO says you and your customers don't need to use the same rounding rules."],
+    ["Do my supplier and I have to use the same GST rounding method?", "No. The ATO's tax invoice guidance says you and your customers don't need to use the same rounding rules, so a one-cent difference between two systems isn't an error on either side."]
+  ],
+  "cta_h": "Let the calculator do the rounding",
+  "cta_p": "Add or remove GST on any amount and get figures rounded to the cent, ready to drop into an invoice. Free, no signup.",
+  "cta_href": "/gst-calculator/",
+  "cta_btn": "Open the GST calculator",
+  "next": ["/blog/how-to-calculate-gst/", "How to calculate GST in Australia"]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "partial-payment-invoice",
+  "title": "Partial Payment Invoice | Template + GST Rules | Invoice-Generator.com.au",
+  "meta": "Partial payment invoice template and worked example for Australia: how to show the amount paid and balance due, when GST is reported on a part payment, and wording to copy.",
+  "h1": "Partial Payment Invoice: Template, Example and GST Rules",
+  "crumb": "Partial payment invoice",
+  "tag": "Getting paid",
+  "faq": [
+    ["What is a partial payment invoice?", "A partial payment invoice is an invoice that shows a customer has paid part of the total and how much is still owing. It keeps the original invoice number and total, lists each payment received with its date, and ends with a balance due."],
+    ["How do I show a partial payment on an invoice?", "Keep the original invoice number, line items and total. Underneath the total add a line for each payment received with its date and amount, then a clear balance due and the date it's payable. Send the updated copy to the customer."],
+    ["Do I need to issue a new invoice for the remaining balance?", "Usually not. A second invoice for the balance can make the same sale appear twice in both sets of books. Update the original invoice to show the payment and the balance, or send a receipt and a statement of account."],
+    ["When do I report GST on a partial payment?", "On a cash basis, the ATO says you only account for the GST in the part of the payment you received in that reporting period. On a non-cash basis, you account for all the GST in the period you issue the tax invoice or receive any payment, whichever happens first."],
+    ["How much GST is in a part payment?", "If the sale is fully taxable and the price includes GST, one-eleventh of the payment is GST. A $1,500 part payment contains $136.36 of GST."],
+    ["Is a partial payment the same as a deposit?", "Not quite. A deposit is agreed in advance and usually invoiced before work starts. A partial payment is any payment that covers only part of an invoice already issued, whether or not it was planned."]
+  ],
+  "cta_h": "Issue the invoice, then record what's been paid",
+  "cta_p": "Create a clear Australian invoice with the total, due date and payment reference in under a minute. Free, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/customer-payment-plan/", "How to set up a customer payment plan"]
+}
