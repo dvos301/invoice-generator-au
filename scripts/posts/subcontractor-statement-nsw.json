@@ -1,0 +1,42 @@
+{
+  "slug": "subcontractor-statement-nsw",
+  "title": "Subcontractor Statement NSW | Fill It In and Get Paid | Invoice-Generator.com.au",
+  "meta": "Subcontractor statement NSW guide: the June 2026 form line by line, who signs it, when a builder can withhold payment, a worked claim and an email to copy.",
+  "h1": "Subcontractor Statement NSW: How to Fill It In and Get Paid",
+  "crumb": "Subcontractor statement NSW",
+  "tag": "Getting paid",
+  "faq": [
+    [
+      "What is a subcontractor statement in NSW?",
+      "It is a signed declaration covering workers compensation premiums, employee remuneration and payroll tax for work under a contract. A subcontractor gives it to the principal contractor, who is then relieved of liability for those amounts if it is completed properly."
+    ],
+    [
+      "Can a builder refuse to pay without a subcontractor statement?",
+      "The builder can withhold payment until the statement is provided, under section 175B(7) of the Workers Compensation Act 1987. They should still answer a security of payment claim with a payment schedule within the time allowed."
+    ],
+    [
+      "Does a sole trader need to complete a subcontractor statement?",
+      "The form is mainly for subcontractors who engage workers, but principals often ask everyone for one. A sole trader with no workers or subcontractors ticks that box and completes only the signature and position parts."
+    ],
+    [
+      "How often do I give a subcontractor statement?",
+      "Give one covering the period of each payment claim, and keep the dates continuous from one statement to the next so there are no uncovered days."
+    ],
+    [
+      "How long should a subcontractor statement be kept?",
+      "The principal contractor must keep it for at least seven years under section 175B of the Workers Compensation Act 1987."
+    ],
+    [
+      "Is a subcontractor statement the same as a supporting statement?",
+      "No. A subcontractor's statement covers wages, workers compensation and payroll tax. A supporting statement is given by a head contractor with a payment claim and deals with whether subcontractors have been paid."
+    ]
+  ],
+  "cta_h": "Send the invoice with your statement",
+  "cta_p": "Create a contractor invoice with your ABN, GST, contract number and claim period. Free PDF, with no signup.",
+  "cta_href": "/contractor-invoice-template-australia/",
+  "cta_btn": "Use the contractor invoice template",
+  "next": [
+    "/blog/credit-application-form/",
+    "Credit application form"
+  ]
+}

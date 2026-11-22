@@ -1,0 +1,42 @@
+{
+  "slug": "credit-application-form",
+  "title": "Credit Application Form | Free Australian Template | Invoice-Generator.com.au",
+  "meta": "Credit application form template for Australian businesses, with how to set a credit limit, consent for credit checks, PPSR timing and unfair term traps.",
+  "h1": "Credit Application Form: Free Australian Template and How to Use It",
+  "crumb": "Credit application form",
+  "tag": "Getting paid",
+  "faq": [
+    [
+      "What is a credit application form?",
+      "It is a form a business customer signs before buying on account. It records the legal entity, contacts, credit limit, payment terms, consent to credit checks and any security the supplier can rely on."
+    ],
+    [
+      "Is a signed credit application legally binding?",
+      "It can form a contract if it sets out terms and is accepted by someone with authority to sign for the customer. Have a lawyer check your terms, particularly guarantees, security interests and interest."
+    ],
+    [
+      "Do I need consent to run a credit check on a customer?",
+      "For an individual, such as a sole trader or director, get written consent. The Privacy Act requires express consent for commercial credit purposes, generally in writing, and written consent for a guarantor."
+    ],
+    [
+      "How do I set a trade credit limit?",
+      "Work out the most the customer will owe when paying on time, then add a small buffer. On 30 days EOM that peak can be two full months of purchases."
+    ],
+    [
+      "How much does a PPSR registration cost?",
+      "An online registration of seven years or less costs $6, seven to 25 years costs $25 and one with no end date costs $115. An online search costs $2."
+    ],
+    [
+      "When should a credit application be updated?",
+      "Review it yearly and whenever the customer changes legal entity, ABN or ownership, asks for a higher limit or starts paying late. A new ABN needs a new application."
+    ]
+  ],
+  "cta_h": "Account approved? Invoice it properly",
+  "cta_p": "Put the customer's legal name, ABN, purchase order and due date on every invoice. Make one free, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": [
+    "/blog/bas-due-dates/",
+    "BAS due dates 2026–27"
+  ]
+}

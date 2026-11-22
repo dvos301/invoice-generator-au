@@ -1,0 +1,42 @@
+{
+  "slug": "statement-by-supplier-form",
+  "title": "Statement by Supplier Form | Who Can Use It + Free Wording | Invoice-Generator.com.au",
+  "meta": "Statement by supplier form explained: who can use it instead of quoting an ABN, how to fill it in, wording to copy, a worked invoice and the 47% rule.",
+  "h1": "Statement by Supplier Form: Who Can Use It and How to Fill It In",
+  "crumb": "Statement by supplier form",
+  "tag": "Australia · Tax",
+  "faq": [
+    [
+      "What is a Statement by a supplier form?",
+      "It is ATO form NAT 3346, which a supplier gives a payer to explain why no ABN is quoted and why the payer doesn't need to withhold 47% from the payment."
+    ],
+    [
+      "Do I send the Statement by a supplier to the ATO?",
+      "No. Give it to the business paying you, before they pay. The payer keeps it for five years as evidence of why they didn't withhold."
+    ],
+    [
+      "Can I write my own statement instead of using the ATO form?",
+      "Yes. The ATO accepts a statement with the same information. As a minimum it needs the supplier's name and address, the reason withholding isn't necessary and the supplier's signature. It can be on the invoice."
+    ],
+    [
+      "Can a sole trader use a Statement by a supplier?",
+      "Not for business work. If you are running a business or are entitled to an ABN for the activity, you can't use the form. An individual can use it for a genuine hobby or a private or domestic supply."
+    ],
+    [
+      "What is the $75 rule for no ABN withholding?",
+      "A payer doesn't have to withhold when the payment for the full supply is $75 or less, excluding GST. A larger supply can't be split into smaller payments to get under the limit."
+    ],
+    [
+      "Can I get back the 47% that was withheld?",
+      "You claim it as a credit in your income tax return, using the payment summary the payer gives you. How much reaches you as a refund depends on your overall tax position."
+    ]
+  ],
+  "cta_h": "Got an ABN? Put it on the invoice",
+  "cta_p": "An invoice that quotes your ABN avoids the paperwork altogether. Make one free in under a minute, with or without GST.",
+  "cta_href": "/abn-invoice-template/",
+  "cta_btn": "Use the ABN invoice template",
+  "next": [
+    "/blog/subcontractor-statement-nsw/",
+    "Subcontractor statement NSW"
+  ]
+}
