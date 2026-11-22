@@ -15,6 +15,10 @@ Format: date | slug | target keyword (AU vol / KD) | notes
 2026-11-16 | gst-rounding-rules-australia | gst rounding rules australia: vol not measured (free fallback), no GSC impressions yet | SERP: ATO, taxstore, r/xero, ATO community, payly; how-to-calculate-gst has a short rounding H2 that now links here
 2026-11-16 | partial-payment-invoice | partial payment invoice: vol not measured (free fallback), no GSC impressions yet | SERP: Stripe, invoicehome, aviy.ai, inv24, solidinvoice; AU angle is cash vs non-cash GST timing; deposit-invoice links here
 2026-11-16 | invoicing-overseas-clients-australia | invoicing overseas clients: vol not measured (free fallback), no GSC impressions yet | SERP: ATO x2, gmtax, nanakaccountants, freeinvoiceapp, airwallex, bptax; covers GSTR 2001/2 foreign currency tax invoices; do-i-add-gst and consultant posts link here
+2026-11-22 | bas-due-dates | bas due dates 3,900 / KD 2 | SERP: ATO x2 + small accountant sites (DR not measured); refresh every July; callout is dated 22 Nov 2026; cash-flow and bookkeeping posts link here
+2026-11-22 | statement-by-supplier-form | statement by supplier 900 + statement by supplier form 700 + long form 70 / KD 0-1 | SERP overlap with do-i-need-an-abn about 2/8; that post's section links here
+2026-11-22 | subcontractor-statement-nsw | subcontractor statement 700 + nsw 400 / KD 0 | based on the June 2026 OPT 011 form; s175B(7) wording checked on the 2002 Bill as passed, because legislation.nsw.gov.au blocks automated browsers
+2026-11-22 | credit-application-form | credit application form 400 + template variants 120 / KD 0 | trade credit angle: limit maths, s20F consent, PPSR timing
 
 ## Rejected (don't revisit without new data)
 - what is an invoice (1,000) / tax vs invoice: parent topic is invoice template australia, would cannibalise the money page
@@ -31,3 +35,18 @@ Format: date | slug | target keyword (AU vol / KD) | notes
 - how to cancel / void an invoice: autocomplete is all software-specific (Xero, MYOB, PayPal); credit-note-australia covers the AU method. 2026-11-16
 - gst inclusive vs exclusive: covered by how-to-calculate-gst and do-i-add-gst-to-my-invoice (both rank for the gst-inclusive queries in GSC). 2026-11-16
 - note 2026-11-16: GSC query/page mismatches are now mostly exhausted (remaining high-impression queries all land on a matching page), Ahrefs API was out of units and OpenSEO needs re-authorising, so this week's topics came from autocomplete + SERP checks.
+- price increase letter (60+40), service agreement template australia (50), cancellation policy template (50), variation form (50), payment claim template (30), retention money construction (30), commission invoice (10): AU volume under 150. 2026-11-22
+- adjustment note (10), cash vs accrual gst (10), gst on deposits (30), claim gst without tax invoice (0): under 150, and mostly covered by existing posts. 2026-11-22
+- timesheet invoice template (10): parent topic is timesheet template, wrong intent. 2026-11-22
+- tax invoice vs receipt (150): parent topic "whats a tax invoice", competes with the requirements post. 2026-11-22
+- subcontractor agreement (200): parent topic is subcontractor statement; template variants only 60-70. 2026-11-22
+- payday super (8,000 / KD 44), contractor vs employee australia (10 / KD 28): KD over 15. 2026-11-22
+- credit card surcharge australia (1,500 / KD 14): already an H2 in accept-online-payments with the Oct 2026 ban. 2026-11-22
+
+## Backlog (qualified, not written yet)
+- 2026-11-22 personal services income 2,000 + psi income 300 + results test psi 150 / KD 0-1: SERP has small accountant and calculator sites. Keep distinct from the consultant post's H2.
+- 2026-11-22 trading name vs business name 300 / KD 0 (SERP not checked)
+- 2026-11-22 call out fee 300 / KD 0: forums, quotemate and mira on page 1. Plumbing post has an H2.
+- 2026-11-22 cancel gst registration 250 / KD 0: taxnudge, abmag, gstregister on page 1.
+- 2026-11-22 payg instalments 300 / KD 0, sole trader superannuation 600 + 200 / KD 1, rent receipt template 200 / KD 1 (SERPs not checked)
+- 2026-11-22 to fix: accounts-receivable example says the Q2 BAS is due 28 February 2027; that is a Sunday, so it is due 1 March 2027.
