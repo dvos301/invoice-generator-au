@@ -1,0 +1,42 @@
+{
+  "slug": "cancel-abn",
+  "title": "Cancel ABN | Steps, Deadlines and What to Do First | Invoice-Generator.com.au",
+  "meta": "How to cancel an ABN online, the 28-day and 21-day deadlines, what to lodge and pay first, what cancelling also cancels, and a closing-down timeline example.",
+  "h1": "Cancel ABN: How to Close Your ABN Properly, Step by Step",
+  "crumb": "Cancel ABN",
+  "tag": "Australia · Tax",
+  "faq": [
+    [
+      "How do I cancel my ABN?",
+      "Log in to ABR online services with your myID (linked to the business through Relationship Authorisation Manager), select Cancel ABN, confirm the business has stopped trading or been sold, and submit. Online changes take effect immediately. You can also call the ABR on 13 92 26, lodge the Application to cancel registration form (NAT 2955), or ask your tax or BAS agent."
+    ],
+    [
+      "When do I have to cancel my ABN?",
+      "When your business has been sold, has closed, or is no longer operating in Australia or making supplies connected with Australia. The ABR says that once your business has ceased, you must update your details or cancel your ABN within 28 days."
+    ],
+    [
+      "Does cancelling my ABN cancel GST?",
+      "Yes. Cancelling an ABN also cancels GST, luxury car tax, wine equalisation tax and fuel tax credits registrations. PAYG withholding is different: if you want it cancelled, you must cancel it before you cancel the ABN."
+    ],
+    [
+      "Does cancelling my ABN cancel my business name?",
+      "No. Business names are registered with ASIC, not the ABR. Cancel the business name separately with ASIC after you close, or transfer it if you sold the business and the buyer is keeping the name."
+    ],
+    [
+      "Does it cost anything to cancel an ABN?",
+      "None of the ABR, ATO or business.gov.au pages on cancelling an ABN mention a fee. The real cost is the work beforehand: final activity statements, tax returns and paying any outstanding debts."
+    ],
+    [
+      "Can I get my ABN back after cancelling it?",
+      "Yes. If you start another business you reapply through the Australian Business Register. The ATO says that if you keep the same business structure, you'll be issued the same ABN you had before."
+    ]
+  ],
+  "cta_h": "Closing up? Send your final invoices first",
+  "cta_p": "Bill every finished job before you cancel, while your ABN and GST registration are still active. Make a final tax invoice free in under a minute.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": [
+    "/blog/bad-debts-write-off/",
+    "Writing off bad debts before you close"
+  ]
+}

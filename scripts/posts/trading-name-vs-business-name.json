@@ -1,0 +1,21 @@
+{
+  "slug": "trading-name-vs-business-name",
+  "title": "Trading Name vs Business Name | What's Legal on Your Invoice | Invoice-Generator.com.au",
+  "meta": "Trading name vs business name in Australia: what each means since the 2012 national register, when you must register, ASIC fees from 1 July 2026 and how to show names on invoices.",
+  "h1": "Trading Name vs Business Name: What's the Difference in Australia?",
+  "crumb": "Trading name vs business name",
+  "tag": "Invoicing basics",
+  "faq": [
+    ["What is the difference between a trading name and a business name?", "A business name is registered with ASIC on the national Business Names Register. A trading name is an unregistered name that businesses could use before that register started on 28 May 2012. Trading names have no legal status today, so if you trade under a name that isn't your own, you need a registered business name."],
+    ["Can I still use my old trading name?", "Only by registering it as a business name with ASIC. Business.gov.au says that if you want to keep using an old trading name, you need to register it as a new business name. Old trading names still show on ABN Lookup for historical reference only."],
+    ["Do I need to register a business name as a sole trader?", "Not if you trade under your first name and surname and nothing else. ASIC's example is that John Smith doesn't need to register 'John Smith' but would need to register 'John Smith Gardening' or 'John Smith & Co'."],
+    ["How much does it cost to register a business name?", "From 1 July 2026, ASIC's fee is $47 for one year or $108 for three years. Fees are indexed each 1 July."],
+    ["What name should go on my invoice?", "Your legal name and your ABN, plus your registered business name if you trade under one, for example 'Jane Citizen trading as Harbour Gardening'. A tax invoice must identify the seller and show the seller's ABN, and the name a customer sees should match what ABN Lookup shows."],
+    ["Does a business name stop someone else using my name?", "No. Business.gov.au says registering a business name doesn't give you exclusive rights to it. To stop others using it, you need a registered trade mark through IP Australia."]
+  ],
+  "cta_h": "Put the right names on every invoice",
+  "cta_p": "Add your legal name, registered business name and ABN once, and the generator lays them out properly on a tax invoice. Free, with no signup.",
+  "cta_href": "/abn-invoice-template/",
+  "cta_btn": "Open the ABN invoice template",
+  "next": ["/blog/tax-invoice-requirements-australia/", "Tax invoice requirements: the ATO checklist"]
+}

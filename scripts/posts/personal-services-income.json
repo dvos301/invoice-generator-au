@@ -1,0 +1,21 @@
+{
+  "slug": "personal-services-income",
+  "title": "Personal Services Income (PSI) | The 4 Tests and 80% Rule, With Examples | Invoice-Generator.com.au",
+  "meta": "Personal services income (PSI) explained for Australian contractors: the results test, the 80% rule, the other PSB tests, lost deductions and worked AUD examples.",
+  "h1": "Personal Services Income (PSI): The Tests, the 80% Rule and What They Cost You",
+  "crumb": "Personal services income",
+  "tag": "Australia · Tax",
+  "faq": [
+    ["What is personal services income?", "The ATO defines personal services income (PSI) as income produced mainly, meaning more than 50%, from your personal skills or efforts as an individual. Contractor income for labour or expertise is the typical example. Only individuals can earn PSI, either directly as a sole trader or through a company, partnership or trust."],
+    ["What is the 80% rule for PSI?", "If 80% or more of your PSI in an income year comes from one client and its associates, you fail the 80% rule. You then can't self-assess as a personal services business using the unrelated clients, employment or business premises tests. The results test is the only self-assessment route left."],
+    ["What is the results test for personal services income?", "For at least 75% of your PSI you must be paid to produce a specific result, supply your own tools or equipment where needed, and fix mistakes at your own cost. The ATO says being paid by the hour or day makes it unlikely you meet the first condition."],
+    ["What happens if the PSI rules apply to me?", "You report the income as PSI and you lose some deductions. You can't claim rent, mortgage interest, rates or land tax for your home, or payments and super contributions for an associate who does non-principal work such as bookkeeping or invoicing. If you earn the PSI through a company, partnership or trust, the net PSI is attributed to you and taxed at your personal rates."],
+    ["Do I still report PSI if I pass a test?", "Yes. The ATO says you report PSI in your tax return even if you are a personal services business and the PSI rules don't apply. Sole traders complete the PSI section in myTax or the business and professional items schedule."],
+    ["Does PSI mean I'm an employee?", "No. The PSI rules are tax integrity rules about deductions and income splitting. Whether you're an employee, and whether a client owes you super, are separate questions decided by different rules."]
+  ],
+  "cta_h": "Contracting under the PSI rules? Your invoices still matter",
+  "cta_p": "Clear invoices that show what you were paid for, and by whom, make the 80% rule and results test easy to work out at tax time. Make one free, no signup.",
+  "cta_href": "/contractor-invoice-template-australia/",
+  "cta_btn": "Open the contractor invoice template",
+  "next": ["/blog/sole-trader-superannuation/", "Sole trader superannuation: caps, deductions and examples"]
+}
