@@ -1,0 +1,21 @@
+{
+  "slug": "what-is-bas",
+  "title": "What Is BAS? | Business Activity Statements Explained Simply | Invoice-Generator.com.au",
+  "meta": "What is BAS? A business activity statement reports your GST, PAYG instalments and PAYG withholding to the ATO. Who lodges, what goes on it, a worked example and how to lodge.",
+  "h1": "What Is BAS? Business Activity Statements Explained, With a Worked Example",
+  "crumb": "What is BAS",
+  "tag": "Australia · GST",
+  "faq": [
+    ["What is BAS in simple terms?", "A business activity statement (BAS) is a form you lodge with the ATO to report and pay GST, PAYG instalments, PAYG withholding and some other taxes. If you are registered for GST you must lodge one for every reporting period, usually each quarter."],
+    ["What is the difference between BAS and GST?", "GST is the 10% tax on most goods and services. The BAS is the form you use to report the GST you collected on sales and the GST credits you are claiming on purchases, and to pay the difference to the ATO."],
+    ["Is BAS the same as income tax?", "No. A BAS is not an income tax return. It reports GST and withholding. It can include PAYG instalments, which are prepayments of your income tax that are credited when you lodge your annual tax return."],
+    ["Do I need to lodge a BAS if I am not registered for GST?", "Usually not. A sole trader who is not registered for GST, has no employees and is not in the PAYG instalments system does not lodge a BAS. Business income is reported in the annual individual tax return."],
+    ["Do I have to lodge a BAS if I had no sales?", "Yes. If you are registered and have nothing to report for the period, you still need to lodge a nil BAS by the due date. You can lodge it online or through the ATO's automated phone service."],
+    ["When is a quarterly BAS due?", "The standard quarterly due dates are 28 October, 28 February, 28 April and 28 July. If the date falls on a weekend or public holiday you have until the next business day, and lodging online may give you an extra two weeks for every quarter except the December quarter."]
+  ],
+  "cta_h": "Get the invoices behind your BAS right",
+  "cta_p": "Every BAS figure starts with an invoice. Make a tax invoice with the GST calculated for you, free and with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/bas-due-dates/", "BAS due dates for 2026–27"]
+}

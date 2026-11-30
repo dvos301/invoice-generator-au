@@ -1,0 +1,21 @@
+{
+  "slug": "statutory-demand",
+  "title": "Statutory Demand | When to Use One on an Unpaid Invoice | Invoice-Generator.com.au",
+  "meta": "Statutory demand explained for small businesses owed money: the $4,000 minimum, Form 509H, the 21-day deadline, why it can't be used on a sole trader, and a readiness checklist.",
+  "h1": "Statutory Demand: When to Use One on an Unpaid Invoice, and When Not To",
+  "crumb": "Statutory demand",
+  "tag": "Getting paid",
+  "faq": [
+    ["What is a statutory demand?", "A statutory demand is a formal written demand under section 459E of the Corporations Act requiring a company to pay a debt of at least $4,000 within 21 days of service. If the company does not comply or apply to set the demand aside in that time, it is presumed to be insolvent."],
+    ["What is the minimum debt for a statutory demand?", "The debt, or debts added together, must total at least $4,000 and must be due and payable. Several unpaid invoices owed by the same company can be combined to reach the minimum."],
+    ["Can I serve a statutory demand on a sole trader?", "No. A statutory demand can only be served on a company. For an individual, including a sole trader, the equivalent is a bankruptcy notice, which requires a final court judgment or order of $10,000 or more that is no more than six years old."],
+    ["What is the difference between a letter of demand and a statutory demand?", "A letter of demand is an informal final request for payment that can be sent to anyone and has no legal consequence of its own. A statutory demand is a prescribed form under the Corporations Act that can only be served on a company, and failing to comply creates a presumption that the company is insolvent."],
+    ["What happens if a company ignores a statutory demand?", "After the 21 days pass, the company is presumed insolvent. The creditor can rely on that presumption to apply to the court for the company to be wound up, but the application must be made within three months of the failure to comply."],
+    ["Can a statutory demand be set aside?", "Yes. The company can apply to the court within 21 days of service. A court may set the demand aside if there is a genuine dispute about the debt, the company has an offsetting claim, a defect in the demand would cause substantial injustice, or for some other reason. The 21 days cannot be extended."]
+  ],
+  "cta_h": "Start with invoices that leave nothing to dispute",
+  "cta_p": "A clear invoice with a due date, your terms and the customer's correct legal name is the base of every debt recovery step. Make one free, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/letter-of-demand-template/", "Letter of demand template"]
+}

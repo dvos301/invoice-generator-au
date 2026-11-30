@@ -1,0 +1,21 @@
+{
+  "slug": "sole-trader-tax",
+  "title": "Sole Trader Tax | 2026–27 Rates and How Much to Set Aside | Invoice-Generator.com.au",
+  "meta": "Sole trader tax in Australia for 2026–27: the new 15% rate, worked examples from $70,000 to $120,000 profit, the $1,000 small business offset, PAYG instalments and what to set aside.",
+  "h1": "Sole Trader Tax in Australia: 2026–27 Rates, Worked Examples and What to Set Aside",
+  "crumb": "Sole trader tax",
+  "tag": "Australia · Tax",
+  "faq": [
+    ["How much tax does a sole trader pay in Australia?", "A sole trader pays personal income tax on business profit at individual rates, plus the 2% Medicare levy. For 2026–27 a sole trader with an $80,000 profit and no other income pays about $15,120, or 18.9% of profit, after the $1,000 small business income tax offset."],
+    ["What are the sole trader tax rates for 2026–27?", "They are the resident individual rates: nil up to $18,200, 15c for each dollar from $18,201 to $45,000, 30c from $45,001 to $135,000, 37c from $135,001 to $190,000 and 45c above $190,000. The Medicare levy of 2% is on top."],
+    ["Do sole traders get the tax-free threshold?", "Yes. A resident sole trader gets the $18,200 tax-free threshold, but only once across all income. If you also earn wages that already use the threshold, your business profit is taxed from the first dollar at your marginal rate."],
+    ["What is the small business income tax offset?", "It is an offset of up to $1,000 a year for sole traders and others with small business income, where the business has an aggregated turnover under $5 million. It is 16% of the tax payable on your net small business income, and the ATO calculates it automatically from your tax return."],
+    ["Do sole traders pay tax quarterly?", "Often, yes. Once your latest tax return shows instalment income of $4,000 or more, tax payable of $1,000 or more and notional tax of $500 or more, the ATO enters you into PAYG instalments. Most people then prepay quarterly on 28 October, 28 February, 28 April and 28 July."],
+    ["Does a sole trader lodge a separate business tax return?", "No. A sole trader reports business income and expenses in the business section of their individual tax return, using their own tax file number. There is no separate business tax return for sole traders."]
+  ],
+  "cta_h": "Tax starts with a proper invoice",
+  "cta_p": "Numbered invoices make tax time simple. Create one with your ABN and GST handled for you, free and with no signup.",
+  "cta_href": "/sole-trader-invoice-generator/",
+  "cta_btn": "Open the sole trader invoice generator",
+  "next": ["/blog/sole-trader-superannuation/", "Sole trader superannuation: paying yourself super"]
+}

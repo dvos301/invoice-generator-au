@@ -1,0 +1,21 @@
+{
+  "slug": "how-to-register-for-gst",
+  "title": "How to Register for GST | Steps, 21-Day Rule and What to Choose | Invoice-Generator.com.au",
+  "meta": "How to register for GST in Australia: the four ways to register, the 21-day deadline, the start date, reporting cycle and accounting method to choose, and what registering late costs.",
+  "h1": "How to Register for GST in Australia: Steps, Deadlines and the Choices That Matter",
+  "crumb": "How to register for GST",
+  "tag": "Australia · GST",
+  "faq": [
+    ["How do I register for GST in Australia?", "Get an ABN first. Then register through the ATO's Online services for business, by phoning the ATO on 13 28 66, or through a registered tax or BAS agent. You can also register for GST as part of your ABN application. The ATO then notifies you in writing of your registration details and the date it takes effect."],
+    ["How long do I have to register for GST?", "You must register within 21 days of your GST turnover reaching the $75,000 threshold, or of becoming aware that it will. If you start a new business and expect to reach $75,000 in the first year, you should register from the start."],
+    ["Can I backdate my GST registration?", "Yes, you can apply to backdate it by phoning the ATO's Business enquiries line. Unless there is fraud or evasion, the ATO can't backdate a GST registration by more than four years. You owe GST on taxable sales from the backdated date and can claim GST credits from that date if you hold tax invoices."],
+    ["What happens if I register for GST late?", "The ATO says you may have to pay GST on the sales you made from the date you were required to register, even if you didn't include GST in the price of those sales. You may also have to pay penalties and interest."],
+    ["Can I register for GST if I earn under $75,000?", "Yes. Registration is optional below the threshold. If you choose to register, you generally must stay registered for at least 12 months, charge GST on taxable sales, issue tax invoices and lodge activity statements."],
+    ["Do I need an ABN before I register for GST?", "Yes. You need an Australian business number before you can register for GST. You can apply for both at the same time, but if the ABN application is refused the GST registration will not go ahead."]
+  ],
+  "cta_h": "Registered for GST? Send your first tax invoice",
+  "cta_p": "Add your ABN, the GST line and the words Tax invoice in one step. Free, with no signup.",
+  "cta_href": "/tax-invoice-template/",
+  "cta_btn": "Open the tax invoice template",
+  "next": ["/blog/what-is-bas/", "What is BAS and how do you lodge it?"]
+}
