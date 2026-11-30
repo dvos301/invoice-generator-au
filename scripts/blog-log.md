@@ -23,6 +23,10 @@ Format: date | slug | target keyword (AU vol / KD) | notes
 2026-11-23 | cancel-abn | cancel abn 2,800 + how to cancel abn 1,000 / KD 4-6 | page 1 is all government (ABR, ATO, business.gov.au, DR80-100); covers GST-only cancellation as an H2 (21-day rule); do-i-need-an-abn and gst-threshold posts link here
 2026-11-23 | sole-trader-superannuation | sole trader superannuation 600 + superannuation for sole traders 150 / KD 1 | SERP: ATO, NAB, super funds (DR34-86), r/AusFinance; uses 2026-27 cap $32,500 and co-contribution $49,293/$64,293, refresh each July; hourly-rate-calculator links here
 2026-11-23 | trading-name-vs-business-name | trading name vs business name 300 + business name vs trading name 50 / KD 0 | SERP: ASIC, business.gov.au, reddit, baxterip (DR26), cleartax (DR28), wrg (DR33); ASIC fees $47/$108 from 1 Jul 2026; how-to-invoice-with-an-abn and tax-invoice-requirements link here
+2026-11-30 | how-to-register-for-gst | how to register for gst 2,400 / KD 4 (register for gst 4,800 / KD 53) | parent topic "gst registration"; the threshold post has no process section, so intent is distinct (how vs whether). SERP: ATO, service.nsw, business.gov.au, ABR, taxfalcon (DR2), Amazon. Angle: start date, cycle and cash vs non-cash choices, late registration cost. Online services menu steps and the cost of registering were not verified, so left out. threshold and do-i-add-gst posts link here
+2026-11-30 | what-is-bas | what is bas 1,900 / KD 2 (parent "bas", TP 11,000) | SERP: ATO, business.gov.au, Xero, Wise, Stripe, Reckon, payroller, riseaccountants (DR4). Worked Oct-Dec 2026 quarter; links to bas-due-dates for dates; bookkeeping post links here
+2026-11-30 | sole-trader-tax | sole trader tax 900 + sole trader tax rates 150 + how much tax does a sole trader pay 80 / KD 0-3 | SERP: business.gov.au, ATO, NAB (DR82), Xero, H&R Block (DR55), taxbyte. Uses 2026-27 rates (15% bracket from 1 Jul 2026), refresh each July. Examples start at $70k profit because LITO and Medicare low-income thresholds were not verified. hourly-rate-calculator and sole-trader invoicing posts link here
+2026-11-30 | statutory-demand | statutory demand 450 / KD 0 | SERP: Federal Court (DR78), LegalVision (DR79), mk.com.au (DR52), svpartners (DR45), stonegate (DR27), coulter (DR29), tdllaw (DR7). Creditor-side angle for unpaid invoices; based on Federal Court Corporations Information Sheet 1 and AFSA bankruptcy notice page; letter-of-demand post links here
 
 ## Rejected (don't revisit without new data)
 - what is an invoice (1,000) / tax vs invoice: parent topic is invoice template australia, would cannibalise the money page
@@ -46,9 +50,17 @@ Format: date | slug | target keyword (AU vol / KD) | notes
 - subcontractor agreement (200): parent topic is subcontractor statement; template variants only 60-70. 2026-11-22
 - payday super (8,000 / KD 44), contractor vs employee australia (10 / KD 28): KD over 15. 2026-11-22
 - credit card surcharge australia (1,500 / KD 14): already an H2 in accept-online-payments with the Oct 2026 ban. 2026-11-22
+- payslip template (1,800 / KD 6): employer payroll intent, off topic for an invoicing site. 2026-11-30
+- invoice book (1,100), receipt book (800): product purchase intent (Officeworks SERP type). 2026-11-30
+- payg withholding (2,600 / KD 14), fuel tax credits (1,400 / KD 19), gst on imports (250 / KD 25), input tax credits (150 / KD 16): KD at or over the limit, or employer/importer audience. 2026-11-30
+- net 30 (150 / KD 55), self employed invoice (150, parent freelance invoice template), tax invoice meaning (100, parent tax invoice), quarterly bas (100, parent bas due dates): KD or parent topic is an existing page. 2026-11-30
+- delivery docket, job sheet, job card, work order, estimate, sales receipt, packing slip, scope of work templates; debit note; reverse charge gst; gst on second hand goods; hobby vs business; final notice letter: all under 150 AU volume. 2026-11-30
 
 ## Backlog (qualified, not written yet)
 - 2026-11-22 call out fee 300 / KD 0: forums, quotemate and mira on page 1. Plumbing post has an H2.
 - 2026-11-22 cancel gst registration 250 / KD 0: gstregister (DR27), ascend (DR3) on page 1. Now an H2 in cancel-abn (2026-11-23); a dedicated post only if it targets the stay-in-business, drop-GST intent.
 - 2026-11-22 payg instalments 300 / KD 0 (parent topic payg, TP 4,600), rent receipt template 200 / KD 1 (SERPs not checked)
 - note 2026-11-23: GSC query/page mismatches still exhausted (every 20+ impression query at position 12+ lands on a matching page). Ahrefs API had units again. Fixed the accounts-receivable Q2 BAS date (now Monday 1 March 2027).
+- 2026-11-30 small business income tax offset 1,200 / KD 0: page 1 is all DR70-90 (ATO x2, business.gov.au, Canstar, Reckon, Xero). Now an H2 in sole-trader-tax; a dedicated post is still open.
+- 2026-11-30 abn vs acn 900 / KD 0 (parent "acn"), sole trader vs company 700 / KD 0, sole trader bank account 500 + do i need a business bank account 250 / KD 0, petty cash 1,000 / KD 0 (TP 100), instalment activity statement 300 / KD 0 (parent "ias"), margin scheme gst 300 / KD 0, cash receipt template 300 / KD 0, bill of sale template 300 / KD 0 (parent car sale receipt), how to pay yourself as a sole trader 200 / KD 0, cents per kilometre 200 / KD 0 (TP 1,600), contractor agreement template 200 / KD 0: SERPs not checked.
+- note 2026-11-30: GSC query/page mismatches still exhausted. The only large one is "chase overdue invoices automatically" (212 impr, pos 24.7) still landing on how-to-chase-overdue-invoices-australia instead of the dedicated post from 2026-11-09. Ahrefs API had units; batches over ~25 keywords return an empty body, so chunk requests.
