@@ -1,0 +1,42 @@
+{
+  "slug": "sole-trader-tax-deductions",
+  "title": "Sole Trader Tax Deductions | What You Can Claim in Australia | Invoice-Generator.com.au",
+  "meta": "Sole trader tax deductions in Australia: what you can and can't claim, car and home office methods, the $20,000 instant asset write-off and a worked example.",
+  "h1": "Sole Trader Tax Deductions: What You Can Claim in Australia",
+  "crumb": "Sole trader tax deductions",
+  "tag": "Australia · Tax",
+  "faq": [
+    [
+      "What can a sole trader claim on tax in Australia?",
+      "Most expenses incurred in carrying on the business that relate to earning assessable income, such as materials, tools and equipment, the business share of car, phone and internet costs, home office running costs, insurance and software. You need records, and you can only claim the business portion of anything used privately."
+    ],
+    [
+      "What can't sole traders claim?",
+      "Private or domestic expenses, entertainment such as client lunches, traffic and parking fines, the GST you've claimed as a GST credit, payments where you didn't meet PAYG withholding obligations, and ATO general interest charge and shortfall interest charge incurred on or after 1 July 2025."
+    ],
+    [
+      "Can a sole trader claim their car?",
+      "Yes, the business share. For a car you can use the cents per kilometre method, which allows up to 5,000 business kilometres per car per year at the ATO's rate, or the logbook method, which claims your business-use percentage of all car expenses. Other vehicles use the actual costs method."
+    ],
+    [
+      "Can a sole trader claim working from home?",
+      "Any sole trader can claim the extra running costs of working from home, for example with the fixed rate method of 70 cents per hour for 2024–25 and 2025–26. Rent, mortgage interest, rates and house insurance can only be claimed if part of the home is set aside as a place of business."
+    ],
+    [
+      "What is the instant asset write-off limit?",
+      "For businesses with an aggregated turnover under $10 million using the simplified depreciation rules, assets costing less than $20,000 each can be deducted in full in the year they're first used or installed ready for use. The limit is tested against the asset's full cost, not the business-use share."
+    ],
+    [
+      "How long should a sole trader keep receipts?",
+      "Keep receipts, tax invoices, logbooks and other records for five years. You need them to prove every deduction if the ATO asks."
+    ]
+  ],
+  "cta_h": "Records start with your invoices",
+  "cta_p": "Numbered invoices with your ABN and GST shown correctly make tax time easier. Create one free, with no signup.",
+  "cta_href": "/sole-trader-invoice-generator/",
+  "cta_btn": "Open the sole trader invoice generator",
+  "next": [
+    "/blog/sole-trader-tax/",
+    "Sole trader tax: 2026–27 rates and what to set aside"
+  ]
+}

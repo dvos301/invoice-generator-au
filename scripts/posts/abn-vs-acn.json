@@ -1,0 +1,42 @@
+{
+  "slug": "abn-vs-acn",
+  "title": "ABN vs ACN | Differences and Which Goes on Your Invoice | Invoice-Generator.com.au",
+  "meta": "ABN vs ACN explained: 11 digits from the ATO vs 9 digits from ASIC, how a company's ABN contains its ACN, and exactly which number your invoice must show.",
+  "h1": "ABN vs ACN: The Difference and Which Number Goes on Your Invoice",
+  "crumb": "ABN vs ACN",
+  "tag": "Invoicing basics",
+  "faq": [
+    [
+      "What is the difference between an ABN and an ACN?",
+      "An ABN is an 11-digit Australian Business Number issued by the ATO to any type of business, including sole traders. An ACN is a 9-digit Australian Company Number issued by ASIC only to companies when they're registered. Most companies have both."
+    ],
+    [
+      "Is the ACN the last 9 digits of the ABN?",
+      "Usually, yes. A company's ABN is often its ACN with two extra digits at the front, for example ACN 123 456 789 and ABN 36 123 456 789. When that's the case, the company can show its ABN wherever it must show its ACN."
+    ],
+    [
+      "Do sole traders have an ACN?",
+      "No. Only companies have an ACN. A sole trader uses their ABN on invoices and for tax."
+    ],
+    [
+      "Does an invoice need an ABN or an ACN?",
+      "A tax invoice must show the seller's ABN. A company's invoices must also show its full company name and its ACN, but if its ABN contains the ACN, showing the ABN satisfies both rules."
+    ],
+    [
+      "Can you have both an ABN and an ACN?",
+      "Yes. Most companies have both: the ACN from ASIC when the company is registered, and an ABN from the ATO for tax, GST and invoicing."
+    ],
+    [
+      "How do I check an ABN or ACN?",
+      "Search the ABN on ABN Lookup, which shows the entity name, entity type, whether the ABN is active and whether it's registered for GST. Search an ACN on ASIC's company register to see whether the company is registered."
+    ]
+  ],
+  "cta_h": "Put the right number on every invoice",
+  "cta_p": "Add your business name and ABN once and create a compliant tax invoice in under a minute. Free, with no signup.",
+  "cta_href": "/abn-invoice-template/",
+  "cta_btn": "Open the ABN invoice template",
+  "next": [
+    "/blog/sole-trader-vs-company/",
+    "Sole trader vs company: costs, tax and when to switch"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "bas-form",
+  "title": "BAS Form | How to Fill In Each Label, With an Example | Invoice-Generator.com.au",
+  "meta": "BAS form guide: where to get your BAS, which labels to fill in (G1, 1A, 1B, W1, W2), paper form rules, nil BAS, and a filled-in quarterly example.",
+  "h1": "BAS Form: Where to Get It and How to Fill In Each Label",
+  "crumb": "BAS form",
+  "tag": "Australia · GST",
+  "faq": [
+    [
+      "Where do I get a BAS form?",
+      "The ATO issues your BAS for each period. If you lodge online, it appears in ATO online services, through myGov for individuals and sole traders or in Online services for business. If you lodge on paper, it's mailed to you. A lost paper BAS can be replaced by phoning 13 28 66."
+    ],
+    [
+      "Can I download a BAS form?",
+      "You can download the ATO's sample quarterly BAS (NAT 4189) as a PDF, but sample forms are for information only and can't be lodged, because each real BAS is unique to you."
+    ],
+    [
+      "What labels do I fill in on a BAS?",
+      "On Simpler BAS, which is the default for GST turnover under $10 million, you complete G1 total sales, 1A GST on sales and 1B GST on purchases. Add W1, W2, W5 and label 4 if you withhold tax from wages, and the PAYG instalment section if it appears on your form."
+    ],
+    [
+      "What goes in G1 on the BAS?",
+      "G1 is total sales for the period, including GST-free and input-taxed sales. You can report it including or excluding GST, and you tick a box to show which."
+    ],
+    [
+      "Do I include cents on my BAS?",
+      "Not on a paper BAS. Show whole dollars only and round cents down."
+    ],
+    [
+      "How do I lodge a nil BAS?",
+      "Online, open the BAS and choose Prepare, then Prepare as nil. Or phone the ATO's automated service on 13 72 26 with your ABN or TFN and the BAS document ID. You can't use the phone service for an annual GST return, if you report GST by instalments, or if the form has a pre-printed amount above zero at certain labels."
+    ]
+  ],
+  "cta_h": "Get the invoices behind your BAS right",
+  "cta_p": "Every G1 and 1A figure comes from your invoices. Create tax invoices with GST worked out for you, free and with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": [
+    "/blog/bas-due-dates/",
+    "BAS due dates for quarterly and monthly lodgers"
+  ]
+}

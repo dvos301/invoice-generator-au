@@ -1,0 +1,42 @@
+{
+  "slug": "sole-trader-vs-company",
+  "title": "Sole Trader vs Company | Costs, Tax and When to Switch | Invoice-Generator.com.au",
+  "meta": "Sole trader vs company in Australia: $636 to register a Pty Ltd, 25% vs personal tax rates, a worked $150,000 profit example, liability, and how your invoices change.",
+  "h1": "Sole Trader vs Company: Costs, Tax and When to Switch",
+  "crumb": "Sole trader vs company",
+  "tag": "Australia · Tax",
+  "faq": [
+    [
+      "What is the difference between a sole trader and a company?",
+      "A sole trader is an individual trading under their own ABN, taxed at personal rates and personally liable for all business debts. A company is a separate legal entity registered with ASIC. It has its own ABN and ACN, pays company tax, lodges its own tax return and is generally liable for its own debts."
+    ],
+    [
+      "Is it better to be a sole trader or a company in Australia?",
+      "For most people starting out, a sole trader is cheaper and simpler. A company tends to make sense when profit is well above what you need to live on, when the work carries a risk of large claims, or when clients require a Pty Ltd. A company changes when and how tax is paid rather than removing it."
+    ],
+    [
+      "How much does it cost to set up a company?",
+      "Registering a proprietary limited company with ASIC costs $636. Reserving a name first costs from $65 if you want to, a business name costs $47 for one year or $108 for three if you trade under a different name, and the ABN is free. There's also an ASIC annual review fee each year and usually higher accounting costs."
+    ],
+    [
+      "Do you pay less tax as a company or sole trader?",
+      "A company pays 25% if it's a base rate entity, or 30% otherwise, on profit it keeps. Sole traders pay personal rates up to 45% plus the 2% Medicare levy. But money you take out of a company as wages or dividends goes on your personal tax return, so the saving depends on how much profit you leave in the company."
+    ],
+    [
+      "Can a company director take drawings?",
+      "No. Money a company earns belongs to the company. A director can be paid wages or director's fees, dividends or loans, but can't take personal drawings the way a sole trader can."
+    ],
+    [
+      "Do I need a new ABN if I change from sole trader to company?",
+      "Yes. The company is a separate entity and gets its own ABN, and its own GST registration if needed. Invoices for work the company does must use the company's name and ABN, not your sole trader ABN."
+    ]
+  ],
+  "cta_h": "Invoicing as a sole trader or a company",
+  "cta_p": "Create a tax invoice with the right name, ABN and GST in under a minute. Free, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": [
+    "/blog/abn-vs-acn/",
+    "ABN vs ACN: which number goes on your invoice"
+  ]
+}
