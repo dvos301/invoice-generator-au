@@ -589,16 +589,192 @@
     showSonicToast(t);
   }
 
-  /* ---------- InvoiceSonic cross-promo ---------- */
+  /* ---------- InvoiceSonic Draft Handoff & Funnel ---------- */
 
-  var SONIC_URL = "https://invoicesonic.com/";
+  var SONIC_TRY_URL = "https://invoicesonic.com/try";
+  var SONIC_HANDOFF_API = "https://invoicesonic.com/api/public/handoff";
 
   function sonicLink(placement) {
-    return SONIC_URL + "?utm_source=invoice-generator.com.au&utm_medium=referral&utm_campaign=" + placement;
+    return SONIC_TRY_URL + "?utm_source=invoice-generator.com.au&utm_medium=referral&utm_campaign=" + encodeURIComponent(placement);
   }
 
   function track(name, params) {
     if (typeof window.gtag === "function") window.gtag("event", name, params || {});
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function extractEmail(text) {
+    var m = String(text || "").match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+    return m ? m[0].trim() : "";
+  }
+
+  function extractPhone(text) {
+    var m = String(text || "").match(/(?:\+?61|0)[2-478](?:[\s\-]?\d){8}/);
+    return m ? m[0].trim() : "";
+  }
+
+  function extractAbnFromText(text) {
+    var m = String(text || "").match(/ABN[:\s#-]*(\d{2}\s?\d{3}\s?\d{3}\s?\d{3})/i);
+    return m ? m[1].replace(/\s+/g, " ").trim() : "";
+  }
+
+  function parsePaymentDetails(raw) {
+    var text = String(raw || "");
+    var bsbMatch = text.match(/BSB[:\s#-]*(\d{3}[\s-]?\d{3})/i) || text.match(/\b(\d{3}-\d{3})\b/);
+    var accMatch = text.match(/(?:Acc(?:ount)?(?:\s*No\.?|\s*Number|\s*#)?|Acct)[:\s#-]*(\d[\d\s-]{4,14})/i);
+    var payIdMatch = text.match(/Pay\s*ID[:\s#-]*([^\n,;]+)/i);
+    var accNameMatch = text.match(/Account\s*Name[:\s#-]*([^\n,;]+)/i);
+    return {
+      bsb: bsbMatch ? bsbMatch[1].replace(/\s+/g, "-") : "",
+      accountNumber: accMatch ? accMatch[1].replace(/\s+/g, "").trim() : "",
+      payid: payIdMatch ? payIdMatch[1].trim() : "",
+      accountName: accNameMatch ? accNameMatch[1].trim() : ""
+    };
+  }
+
+  function encodeBase64Url(obj) {
+    try {
+      var json = JSON.stringify(obj);
+      var bytes = unescape(encodeURIComponent(json));
+      return btoa(bytes).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function buildHandoffPayload(campaign, intent) {
+    var s = collectState();
+    var pay = parsePaymentDetails(s.payDetails);
+    var abnVal = (s.abn || "").trim() || extractAbnFromText(s.fromDetails);
+    var items = (s.items || []).map(function (it) {
+      return {
+        description: (it.desc || "").trim(),
+        quantity: num(it.qty) || 1,
+        unitPrice: num(it.rate) || 0
+      };
+    }).filter(function (it) { return it.description || it.unitPrice > 0; });
+
+    return {
+      source: "invoice-generator.com.au",
+      sourcePage: window.location.pathname || "/",
+      campaign: campaign || "draft_handoff",
+      intent: intent || "draft",
+      docType: docKind(),
+      docTitle: (s.docTitle || "").trim(),
+      invoiceNumber: (s.number || "").trim(),
+      currency: s.currency || "AUD",
+      businessName: (s.fromName || "").trim(),
+      businessEmail: extractEmail(s.fromDetails),
+      businessPhone: extractPhone(s.fromDetails),
+      businessAddress: (s.fromDetails || "").trim(),
+      abn: abnVal,
+      clientName: (s.toName || "").trim(),
+      clientEmail: extractEmail(s.toDetails),
+      clientAddress: (s.toDetails || "").trim(),
+      issueDate: s.issueDate || "",
+      dueDate: s.dueDate || "",
+      reference: (s.reference || "").trim(),
+      taxLabel: (s.taxLabel || "GST").trim(),
+      taxRate: num(s.taxRate),
+      taxInclusive: !!s.taxInclusive,
+      discountValue: num(s.discountValue),
+      discountType: s.discountType === "flat" ? "flat" : "percent",
+      shipping: num(s.shipping),
+      amountPaid: num(s.amountPaid),
+      bsb: pay.bsb,
+      accountNumber: pay.accountNumber,
+      accountName: pay.accountName,
+      payid: pay.payid,
+      payDetailsRaw: (s.payDetails || "").trim(),
+      notes: (s.notes || "").trim(),
+      terms: (s.terms || "").trim(),
+      lineItems: items
+    };
+  }
+
+  function launchSonicHandoff(campaign, intent) {
+    var camp = campaign || "draft_handoff";
+    var payload = buildHandoffPayload(camp, intent || "draft");
+    var t = computeTotals();
+    track("sonic_handoff_click", {
+      campaign: camp,
+      intent: intent || "draft",
+      page: CFG.storageKey,
+      has_business_name: !!payload.businessName,
+      has_client_name: !!payload.clientName,
+      item_count: payload.lineItems.length,
+      total: Math.round(t.total)
+    });
+
+    var baseParams = "utm_source=invoice-generator.com.au&utm_medium=referral&utm_campaign=" + encodeURIComponent(camp);
+    var encodedFallback = encodeBase64Url(payload);
+    var fallbackUrl = SONIC_TRY_URL + "?" + (encodedFallback && encodedFallback.length < 1800 ? "draft=" + encodedFallback + "&" : "") + baseParams;
+
+    // Open tab synchronously inside the click gesture so popup blockers allow it.
+    var win = null;
+    try { win = window.open("", "_blank"); } catch (e) {}
+    if (win) {
+      try {
+        win.document.write(
+          '<!doctype html><html><head><meta charset="utf-8"><title>Opening InvoiceSonic…</title>' +
+          '<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f2f5f7;color:#17252e;display:flex;align-items:center;justify-content:center;min-height:100vh}' +
+          '.box{background:#fff;padding:28px 32px;border-radius:12px;box-shadow:0 8px 30px rgba(23,37,46,.1);text-align:center;max-width:360px}' +
+          'h1{font-size:18px;margin:0 0 8px;color:#0a5843}p{margin:0;font-size:14px;color:#44545f}</style></head>' +
+          '<body><div class="box"><h1>Carrying your invoice over…</h1><p>Loading ' +
+          escapeHtml(payload.invoiceNumber || "your invoice") + ' in InvoiceSonic.</p></div></body></html>'
+        );
+        win.document.close();
+      } catch (e) {}
+    }
+
+    function redirectTo(url) {
+      if (win && !win.closed) {
+        try { win.location.replace(url); return; } catch (e) {}
+      }
+      window.location.href = url;
+    }
+
+    if (typeof fetch !== "function") {
+      redirectTo(fallbackUrl);
+      return;
+    }
+
+    var controller = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = setTimeout(function () {
+      if (controller) controller.abort();
+    }, 2800);
+
+    fetch(SONIC_HANDOFF_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      signal: controller ? controller.signal : undefined
+    })
+      .then(function (res) {
+        clearTimeout(timer);
+        if (!res.ok) throw new Error("handoff status " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (data && data.token) {
+          track("sonic_handoff_token_ok", { campaign: camp });
+          redirectTo(SONIC_TRY_URL + "?handoff=" + encodeURIComponent(data.token) + "&" + baseParams);
+        } else {
+          redirectTo(fallbackUrl);
+        }
+      })
+      .catch(function () {
+        clearTimeout(timer);
+        track("sonic_handoff_fallback", { campaign: camp });
+        redirectTo(fallbackUrl);
+      });
   }
 
   /* Download counter shared by every tool page on this origin.
@@ -607,10 +783,14 @@
   var DOWNLOAD_COUNT_KEY = "ig-download-count";
   var memDownloadCount = 0;
 
-  function bumpDownloadCount() {
+  function getDownloadCount() {
     var stored = 0;
     try { stored = parseInt(localStorage.getItem(DOWNLOAD_COUNT_KEY), 10) || 0; } catch (e) {}
-    var count = Math.max(stored, memDownloadCount) + 1;
+    return Math.max(stored, memDownloadCount);
+  }
+
+  function bumpDownloadCount() {
+    var count = getDownloadCount() + 1;
     memDownloadCount = count;
     try { localStorage.setItem(DOWNLOAD_COUNT_KEY, String(count)); } catch (e) {}
     return count;
@@ -631,61 +811,237 @@
 
   function showSonicToast(t) {
     var count = bumpDownloadCount();
-    if (document.querySelector(".sonic-toast")) return;
+    var existing = document.querySelector(".sonic-modal-backdrop");
+    if (existing) existing.remove();
 
     var kind = docKind();
-    var title = ($("#doc-title").value || "").toUpperCase();
+    var invNum = ($("#inv-number").value || "INV-0001").trim();
+    var clientName = ($("#to-name").value || "").trim();
+    var clientLabel = clientName ? escapeHtml(clientName) : "your client";
     var total = t && t.total ? t.total : 0;
     var repeat = count >= 2;
-    var placement = repeat ? "post_download_repeat" : "post_download";
-    var head = kind.charAt(0).toUpperCase() + kind.slice(1) + " downloaded";
+    var placement = repeat ? "post_download_repeat_handoff" : "post_download_handoff";
+    var head = kind.charAt(0).toUpperCase() + kind.slice(1) + " " + escapeHtml(invNum) + " downloaded";
 
-    // One tailored line for higher-stakes invoices (never for quotes or receipts).
-    var variant = "standard";
-    var extra = "";
-    if (kind === "invoice" && total >= 1000 && !ZERO_DECIMAL[$("#currency").value]) {
-      variant = "big_invoice";
-      extra = "<p>Waiting on " + money(total) + "? See the moment your client opens the invoice, so you know exactly when to follow up.</p>";
-    } else if (!repeat && kind === "invoice" && title.indexOf("TAX INVOICE") !== -1) {
-      variant = "tax_invoice";
-      extra = "<p>Keep every tax invoice in one secure cloud history instead of a downloads folder.</p>";
-    }
+    var summaryParts = [escapeHtml(invNum)];
+    if (clientName) summaryParts.push("for " + escapeHtml(clientName));
+    if (total > 0) summaryParts.push(escapeHtml(money(total)));
 
-    var body;
+    var lead;
+    var cta;
     if (!repeat) {
-      body = "<p>Now send it, track the payment, and auto-remind late payers — start free with <strong>InvoiceSonic</strong>, our full invoicing app.</p>";
-    } else if (kind === "quote") {
-      body = "<p>That's your " + ordinal(count) + " download here. Send quotes clients can accept online, then turn them into invoices with the line items carried over — <strong>InvoiceSonic Pro</strong>, 7-day free trial.</p>";
-    } else if (kind === "receipt") {
-      body = "<p>That's your " + ordinal(count) + " download here. Email receipts the moment you mark an invoice paid, and keep each client's history in one place — <strong>InvoiceSonic Pro</strong>, 7-day free trial.</p>";
+      lead = "Skip manual emailing and chasing — carry <strong>" + escapeHtml(invNum) + "</strong> straight into <strong>InvoiceSonic</strong> (zero re-typing). We'll email it to <strong>" + clientLabel + "</strong>, show you when they open it, and auto-chase if overdue — <strong>$5 first month</strong>.";
+      cta = "Email & auto-chase this invoice (already filled in) →";
     } else {
-      body = "<p>That's your " + ordinal(count) + " download here. Save your clients, keep every invoice in one history and get paid faster with automatic reminders — <strong>InvoiceSonic Pro</strong>, 7-day free trial.</p>";
+      lead = "That's your <strong>" + ordinal(count) + "</strong> " + kind + " here. Import <strong>" + escapeHtml(invNum) + "</strong> into <strong>InvoiceSonic</strong> once so your ABN, BSB &amp; clients are saved for next time — plus read receipts and automatic overdue reminders (<strong>$5 first month</strong>).";
+      cta = "Import & send this " + kind + " (already filled in) →";
     }
-    var cta = repeat ? "Start the 7-day free trial" : "Try InvoiceSonic free";
 
-    var el = document.createElement("div");
-    el.className = "sonic-toast";
-    el.setAttribute("role", "status");
-    el.innerHTML =
-      '<button type="button" class="st-close" aria-label="Dismiss">×</button>' +
-      '<div class="st-head"><span class="tick">✓</span> ' + head + "</div>" +
-      body + extra +
-      '<a class="btn btn-primary" target="_blank" rel="noopener" href="' + sonicLink(placement) + '">' + cta + "</a>";
-    var eventParams = { placement: placement, count: count, doc_kind: kind, variant: variant };
-    el.querySelector(".st-close").addEventListener("click", function () { el.remove(); });
-    el.querySelector("a").addEventListener("click", function () {
-      track("sonic_click", eventParams);
+    var backdrop = document.createElement("div");
+    backdrop.className = "sonic-modal-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-label", head);
+    backdrop.innerHTML =
+      '<div class="sonic-modal">' +
+        '<button type="button" class="sm-close" aria-label="Close">×</button>' +
+        '<div class="sm-head"><span class="tick">✓</span> <span>' + head + "</span></div>" +
+        '<div class="sm-summary"><strong>Ready to carry over:</strong> ' + summaryParts.join(" · ") + "</div>" +
+        "<p>" + lead + "</p>" +
+        '<ul class="sm-perks">' +
+          "<li>Your business name, ABN, BSB/PayID &amp; line items carry over automatically</li>" +
+          "<li>Email directly to " + clientLabel + " &amp; see the moment they open it</li>" +
+          "<li>Automatic polite reminders at 7, 14 &amp; 30 days overdue</li>" +
+        "</ul>" +
+        '<button type="button" class="btn btn-primary js-modal-handoff">' + cta + "</button>" +
+        '<button type="button" class="sm-dismiss">No thanks, keep using the free PDF tool</button>' +
+      "</div>";
+
+    var eventParams = { placement: placement, count: count, doc_kind: kind };
+    function closeModal() {
+      backdrop.remove();
+      document.removeEventListener("keydown", onEsc);
+    }
+    function onEsc(e) { if (e.key === "Escape") closeModal(); }
+    document.addEventListener("keydown", onEsc);
+
+    backdrop.addEventListener("click", function (e) {
+      if (e.target === backdrop) closeModal();
     });
+    backdrop.querySelector(".sm-close").addEventListener("click", closeModal);
+    backdrop.querySelector(".sm-dismiss").addEventListener("click", closeModal);
+    backdrop.querySelector(".js-modal-handoff").addEventListener("click", function () {
+      track("sonic_click", eventParams);
+      closeModal();
+      launchSonicHandoff(placement, repeat ? "repeat" : "email");
+    });
+
     track("sonic_toast_shown", eventParams);
-    document.body.appendChild(el);
-    setTimeout(function () { if (el.parentNode) el.remove(); }, 30000);
+    document.body.appendChild(backdrop);
+  }
+
+  function injectFunnelUI() {
+    var gen = $(".generator");
+    if (!gen) return;
+
+    // 1. Primary Draft Handoff button right next to "Download PDF" in side panel
+    var btnRow = $(".side-panel .btn-row");
+    var dlBtn = btnRow ? btnRow.querySelector(".js-download") : null;
+    if (btnRow && dlBtn && !btnRow.querySelector(".js-handoff-primary")) {
+      var handoffBtn = document.createElement("button");
+      handoffBtn.type = "button";
+      handoffBtn.className = "btn btn-handoff js-handoff-primary";
+      handoffBtn.textContent = "✉ Email to client & track opens →";
+      handoffBtn.addEventListener("click", function () {
+        launchSonicHandoff("draft_handoff", "email");
+      });
+      dlBtn.insertAdjacentElement("afterend", handoffBtn);
+    }
+
+    // Mobile bar: add compact Email & track button beside Download PDF
+    var mobileBar = $(".mobile-download");
+    if (mobileBar && !mobileBar.querySelector(".js-mobile-handoff")) {
+      var mBtn = document.createElement("button");
+      mBtn.type = "button";
+      mBtn.className = "btn btn-handoff js-mobile-handoff";
+      mBtn.textContent = "✉ Email & track →";
+      mBtn.addEventListener("click", function () {
+        launchSonicHandoff("mobile_draft_handoff", "email");
+      });
+      mobileBar.appendChild(mBtn);
+    }
+
+    // 2. Interactive Ghost Utility Buttons inside the side panel actions card (A4)
+    var actionsCard = btnRow ? btnRow.closest(".panel-card") : null;
+    if (actionsCard && !actionsCard.querySelector(".ghost-tools")) {
+      var ghostWrap = document.createElement("div");
+      ghostWrap.className = "ghost-tools";
+      ghostWrap.innerHTML =
+        '<span class="ghost-tools-label">Client &amp; follow-up tools</span>' +
+        '<div class="ghost-tools-list">' +
+          '<button type="button" class="ghost-tool-btn" data-ghost="save_client" aria-expanded="false"><span>💾 Save client for next time</span><span class="gt-arrow">→</span></button>' +
+          '<button type="button" class="ghost-tool-btn" data-ghost="email_client" aria-expanded="false"><span>📨 Email directly to client</span><span class="gt-arrow">→</span></button>' +
+          '<button type="button" class="ghost-tool-btn" data-ghost="overdue_reminder" aria-expanded="false"><span>⏰ Set overdue reminder</span><span class="gt-arrow">→</span></button>' +
+        "</div>";
+      actionsCard.appendChild(ghostWrap);
+
+      var activePop = null;
+      var activeKey = null;
+
+      function closePopover() {
+        if (activePop) { activePop.remove(); activePop = null; }
+        activeKey = null;
+        $$(".ghost-tool-btn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+      }
+
+      var GHOST_COPY = {
+        save_client: {
+          intent: "save_client",
+          title: "Save this client & your BSB/ABN once",
+          desc: function (inv, cli) {
+            return "Carry " + inv + " over to reuse " + cli + ", your ABN and PayID/BSB on every future invoice without re-typing.";
+          },
+          cta: "Carry invoice over & save client →"
+        },
+        email_client: {
+          intent: "email",
+          title: "Email directly & see when they open it",
+          desc: function (inv, cli) {
+            return "Send " + inv + " straight to " + cli + " with a live read receipt so you know the moment they view it.";
+          },
+          cta: "Carry invoice over & email →"
+        },
+        overdue_reminder: {
+          intent: "overdue_reminder",
+          title: "Auto-chase overdue invoices politely",
+          desc: function (inv, cli) {
+            return "Send " + inv + " to " + cli + " and let automatic reminders follow up at 7, 14 &amp; 30 days overdue if unpaid.";
+          },
+          cta: "Carry invoice over & set reminder →"
+        }
+      };
+
+      ghostWrap.querySelectorAll(".ghost-tool-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var key = btn.getAttribute("data-ghost");
+          if (activeKey === key) { closePopover(); return; }
+          closePopover();
+          activeKey = key;
+          btn.setAttribute("aria-expanded", "true");
+
+          var cfg = GHOST_COPY[key];
+          var inv = escapeHtml(($("#inv-number").value || "INV-0001").trim());
+          var cliRaw = ($("#to-name").value || "").trim();
+          var cli = cliRaw ? "<strong>" + escapeHtml(cliRaw) + "</strong>" : "your client";
+
+          var pop = document.createElement("div");
+          pop.className = "ghost-popover";
+          pop.setAttribute("role", "region");
+          pop.setAttribute("aria-label", cfg.title);
+          pop.innerHTML =
+            '<button type="button" class="gp-close" aria-label="Close">×</button>' +
+            '<span class="gp-badge">Powered by InvoiceSonic</span>' +
+            '<div class="gp-title">' + cfg.title + "</div>" +
+            "<p>" + cfg.desc(inv, cli) + " Our sister app for AU sole traders carries your invoice over in 1 click ($5 first month).</p>" +
+            '<button type="button" class="btn btn-primary js-gp-go">' + cfg.cta + "</button>";
+          pop.querySelector(".gp-close").addEventListener("click", closePopover);
+          pop.querySelector(".js-gp-go").addEventListener("click", function () {
+            track("sonic_ghost_handoff", { tool: key, page: CFG.storageKey });
+            launchSonicHandoff("ghost_" + key, cfg.intent);
+          });
+          ghostWrap.appendChild(pop);
+          activePop = pop;
+          track("sonic_ghost_open", { tool: key, page: CFG.storageKey });
+        });
+      });
+    }
+
+    // 3. Repeat-User High-Intent Banner above generator on Invoice #2+ (A2)
+    var dismissed = false;
+    try { dismissed = sessionStorage.getItem("ig-repeat-banner-dismissed") === "1"; } catch (e) {}
+    if (getDownloadCount() >= 1 && !dismissed && !document.querySelector(".repeat-banner")) {
+      var banner = document.createElement("div");
+      banner.className = "repeat-banner";
+      banner.setAttribute("role", "region");
+      banner.setAttribute("aria-label", "Import into InvoiceSonic");
+      banner.innerHTML =
+        '<div class="repeat-banner-inner">' +
+          '<div class="repeat-banner-copy"><strong>Typing your ABN, BSB &amp; client details again?</strong> Import this invoice into InvoiceSonic once — reuse clients, track opens &amp; auto-chase late payers ($5 first month).</div>' +
+          '<div class="repeat-banner-actions">' +
+            '<button type="button" class="btn js-repeat-handoff">Import this invoice →</button>' +
+            '<button type="button" class="rb-close" aria-label="Dismiss banner">×</button>' +
+          "</div>" +
+        "</div>";
+      banner.querySelector(".js-repeat-handoff").addEventListener("click", function () {
+        track("sonic_click", { placement: "repeat_user_banner", count: getDownloadCount() });
+        launchSonicHandoff("repeat_user_banner", "repeat");
+      });
+      banner.querySelector(".rb-close").addEventListener("click", function () {
+        banner.remove();
+        try { sessionStorage.setItem("ig-repeat-banner-dismissed", "1"); } catch (e) {}
+      });
+      gen.parentNode.insertBefore(banner, gen);
+      track("sonic_repeat_banner_shown", { count: getDownloadCount(), page: CFG.storageKey });
+    }
   }
 
   function wireSonicLinks() {
     $$("[data-sonic]").forEach(function (a) {
       var placement = a.getAttribute("data-sonic");
       a.href = sonicLink(placement);
-      a.addEventListener("click", function () { track("sonic_click", { placement: placement }); });
+      if (placement === "side_panel" || a.hasAttribute("data-sonic-handoff")) {
+        a.addEventListener("click", function (e) {
+          if ($("#items-body")) {
+            e.preventDefault();
+            track("sonic_click", { placement: placement });
+            launchSonicHandoff(placement, "draft");
+          } else {
+            track("sonic_click", { placement: placement });
+          }
+        });
+      } else {
+        a.addEventListener("click", function () { track("sonic_click", { placement: placement }); });
+      }
     });
   }
 
@@ -707,10 +1063,18 @@
       $("#doc-title").value = CFG.docTitle;
       $("#inv-number").value = CFG.numberPrefix + "0001";
       $("#issue-date").value = todayISO();
+      if (CFG.defaultDueDays) $("#due-date").value = todayISO(CFG.defaultDueDays);
       $("#tax-label").value = CFG.taxLabel;
       $("#tax-rate").value = CFG.taxRate;
       $("#tax-inclusive").checked = CFG.taxInclusive;
-      addItemRow();
+      if (CFG.defaultPayDetails && $("#pay-details")) $("#pay-details").value = CFG.defaultPayDetails;
+      if (CFG.defaultNotes && $("#notes")) $("#notes").value = CFG.defaultNotes;
+      if (CFG.defaultTerms && $("#terms")) $("#terms").value = CFG.defaultTerms;
+      if (Array.isArray(CFG.defaultItems) && CFG.defaultItems.length) {
+        CFG.defaultItems.forEach(function (it) { addItemRow(it); });
+      } else {
+        addItemRow();
+      }
     }
     if (CFG.docTitle === "QUOTE" && $("#doc-title").value.trim().toUpperCase() !== "QUOTE") {
       var restoredDueLabel = $("#due-date").closest("div").querySelector(".field-label");
@@ -794,6 +1158,7 @@
       $("#doc-title").focus();
     });
 
+    injectFunnelUI();
     wireSonicLinks();
     recalc();
   }
