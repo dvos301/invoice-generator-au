@@ -1,0 +1,21 @@
+{
+  "slug": "payg-instalments",
+  "title": "PAYG Instalments Explained | Thresholds, Due Dates + Varying | Invoice-Generator.com.au",
+  "meta": "PAYG instalments for sole traders: the three entry thresholds, amount vs rate with a seasonal example, quarterly due dates, how to vary, and the 85% rule that triggers interest.",
+  "h1": "PAYG Instalments Explained: Who Pays, When, and How to Vary Them",
+  "crumb": "PAYG instalments",
+  "tag": "Australia · Tax",
+  "faq": [
+    ["What are PAYG instalments?", "PAYG instalments are regular prepayments of income tax on your business and investment income, usually paid quarterly. When you lodge your tax return, the instalments are credited against your tax, the ATO refunds any excess and you pay any shortfall."],
+    ["When do sole traders have to start paying PAYG instalments?", "The ATO enters an individual automatically when their latest tax return shows instalment income of $4,000 or more, tax payable of $1,000 or more on the notice of assessment, and estimated (notional) tax of $500 or more. You can also enter voluntarily."],
+    ["When are quarterly PAYG instalments due?", "Generally 28 October, 28 February, 28 April and 28 July for the quarters ending September, December, March and June. Lodging online may give you an extra two weeks, and monthly GST reporters pay on the 21st. Your statement shows the exact date."],
+    ["Should I use the instalment amount or the instalment rate?", "The instalment amount is a fixed figure that suits steady income. The instalment rate is multiplied by each quarter's instalment income, so payments rise and fall with your income, which suits seasonal or lumpy businesses. Either way your total tax for the year is the same."],
+    ["What happens if I vary my PAYG instalments too low?", "If your varied instalments are less than 85% of the actual tax on your instalment income for the year, you may be charged the general interest charge on the difference, plus the shortfall itself and possibly penalties."],
+    ["Do I include GST in my instalment income?", "No. Instalment income is your gross business and investment income excluding GST. Capital gains are also left out when the ATO works out the entry thresholds."]
+  ],
+  "cta_h": "Every invoice feeds your instalment income",
+  "cta_p": "Clear invoices with GST shown separately make the T1 figure a simple total. Create a professional tax invoice free, with no signup.",
+  "cta_href": "/invoice-generator-australia/",
+  "cta_btn": "Open the Australian invoice generator",
+  "next": ["/blog/bas-form/", "BAS form: how to fill in each label"]
+}

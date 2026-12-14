@@ -1,0 +1,21 @@
+{
+  "slug": "small-business-income-tax-offset",
+  "title": "Small Business Income Tax Offset | Who Gets $1,000 + Worked Examples | Invoice-Generator.com.au",
+  "meta": "Small business income tax offset explained: who's eligible, the 16% formula, the income level where you hit the $1,000 cap, and worked examples for sole traders with and without a wage.",
+  "h1": "Small Business Income Tax Offset: How the $1,000 Offset Works, With Worked Examples",
+  "crumb": "Small business income tax offset",
+  "tag": "Australia · Tax",
+  "faq": [
+    ["How much is the small business income tax offset?", "It is 16% of the income tax on your net small business income, up to a maximum of $1,000 a year. The 16% rate has applied since the 2021–22 income year."],
+    ["Who is eligible for the small business income tax offset?", "Individuals who carry on a business as a sole trader, or who receive a share of net small business income from a partnership or trust that is a small business entity. The business must have an aggregated turnover of less than $5 million. Companies are not eligible."],
+    ["Do I need to apply for the small business income tax offset?", "No. You report your business income and net small business income in your tax return, and the ATO calculates the offset and shows it on your notice of assessment. The ATO's calculator only helps you work out the income amounts to enter."],
+    ["At what income do sole traders get the full $1,000?", "If all your income is business income, you reach the $1,000 cap once your basic income tax is $6,250. That happens at a taxable income of about $51,540 using 2025–26 rates, or about $52,430 using 2026–27 rates. If you also earn a wage, you need a higher income to reach the cap."],
+    ["Does salary count toward the small business income tax offset?", "No. Salary and wages, director's fees, government pensions, non-business interest and dividends, and net capital gains are all left out of net small business income. Personal services income is also excluded unless you are a personal services business."],
+    ["Can I get the offset if my business made a loss?", "No. If your net small business income is a loss, it is treated as zero and you are not entitled to the offset for that year."]
+  ],
+  "cta_h": "Keep your business income easy to total",
+  "cta_p": "Every invoice you send is part of the business income figure in your tax return. Make clean, numbered tax invoices free, with no signup.",
+  "cta_href": "/sole-trader-invoice-generator/",
+  "cta_btn": "Open the sole trader invoice generator",
+  "next": ["/blog/sole-trader-tax/", "Sole trader tax: rates and a worked example"]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "security-of-payment-act-vic",
+  "title": "Security of Payment Act Vic | 2026 Changes + Payment Claim Template | Invoice-Generator.com.au",
+  "meta": "Victoria's Security of Payment Act after the 15 April 2026 changes: when you can claim, the exact payment claim wording, the 20 business day cap, a worked timeline and what to do if you're not paid.",
+  "h1": "Security of Payment Act Vic: How to Get Paid Under the 2026 Rules",
+  "crumb": "Security of Payment Act Vic",
+  "tag": "Getting paid",
+  "faq": [
+    ["What is the Security of Payment Act in Victoria?", "It is the Building and Construction Industry Security of Payment Act 2002 (Vic). It gives anyone who carries out construction work or supplies related goods and services under a construction contract a statutory right to progress payments, plus fast remedies such as adjudication, suspension of work and court action if they aren't paid."],
+    ["What changed in the Victorian Security of Payment Act in 2026?", "From 15 April 2026, reference dates were removed so claims can be made from the last day of each month worked, the deadline for a final claim moved from 3 to 6 months after practical completion, payment terms were capped at 20 business days after a claim, excluded amounts and claimable variations were repealed, retention and other performance securities became claimable, and 22 December to 10 January stopped counting as business days."],
+    ["What must a Victorian payment claim say?", "It must identify the construction work or related goods and services, state the amount claimed, and include the statement: 'This is a payment claim under the Building and Construction Industry Security of Payment Act 2002'."],
+    ["How long does a builder have to respond to a payment claim in Victoria?", "The respondent must either pay in full by the due date or serve a payment schedule within 10 business days after the claim is served, or sooner if the contract says so. If it does neither, it becomes liable for the full amount claimed."],
+    ["Does the Security of Payment Act apply to home renovations in Victoria?", "Not to a contract between a builder or tradie and a home owner for domestic building work, unless the owner is in the business of building residences. It does apply to subcontracts on that same job, so a subcontractor can use it against the builder."],
+    ["Can a contract make me wait 30 days for payment in Victoria?", "Not under a payment claim made under the Act. Since 15 April 2026, any contract term that makes a progress payment due more than 20 business days after a payment claim is served has no effect."]
+  ],
+  "cta_h": "Send your next payment claim as a proper tax invoice",
+  "cta_p": "Add your line items, GST and the Security of Payment statement in the notes, then download a PDF to serve. Free, with no signup.",
+  "cta_href": "/subcontractor-invoice-template-australia/",
+  "cta_btn": "Open the subcontractor invoice template",
+  "next": ["/blog/progress-claim-template/", "Progress claim template for every state"]
+}

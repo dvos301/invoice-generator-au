@@ -1,0 +1,21 @@
+{
+  "slug": "gst-free-items",
+  "title": "GST Free Items Australia | What's Exempt + How to Invoice Them | Invoice-Generator.com.au",
+  "meta": "GST-free items in Australia: the ATO's main list, which foods and health services qualify, GST-free vs input taxed, and a worked invoice that mixes taxable and GST-free lines.",
+  "h1": "GST-Free Items in Australia: What's Exempt and How to Invoice Them",
+  "crumb": "GST-free items",
+  "tag": "Australia · GST",
+  "faq": [
+    ["What items are GST-free in Australia?", "The main GST-free items are most basic food, some medical, health and care services, some medical aids, medicines and menstrual products, some education courses and childcare, water, sewerage and drainage, exports, international transport and mail, precious metals, farmland, and the sale of a business as a going concern. Most categories have conditions."],
+    ["Is GST-free the same as GST exempt?", "Yes, in everyday use. The ATO says GST-free items are often referred to as exempt from GST. GST-free is the legal term, and it is different from input taxed."],
+    ["What is the difference between GST-free and input taxed?", "Neither includes GST in the price. With a GST-free sale you can still claim GST credits on the purchases used to make it. With an input-taxed sale, such as financial supplies or renting out residential premises, you can't claim those credits."],
+    ["Is all food GST-free in Australia?", "No. Basic food such as fresh fruit, vegetables, meat, bread, milk and eggs is GST-free, but food eaten on the premises, takeaway hot food, confectionery, biscuits, chips, soft drinks, ice cream, prepared meals and platters are taxable."],
+    ["How do I show GST-free items on a tax invoice?", "If an invoice has both taxable and GST-free items, it must clearly show which items are taxable, each taxable sale, the GST amount and the total. A common method is to mark taxable lines with an asterisk and add a note explaining it."],
+    ["Is remedial massage GST-free?", "Not on the basis of being a health service. The ATO uses remedial massage as its example of a service that is similar to physiotherapy but is not a listed health service, so it is not GST-free under the health services rules."]
+  ],
+  "cta_h": "Invoice GST-free and taxable lines correctly",
+  "cta_p": "Mark each line as taxable or GST-free and the GST total only counts what it should. Make a compliant tax invoice free, with no signup.",
+  "cta_href": "/tax-invoice-template/",
+  "cta_btn": "Open the tax invoice template",
+  "next": ["/blog/do-i-add-gst-to-my-invoice/", "Do I add GST to my invoice?"]
+}
