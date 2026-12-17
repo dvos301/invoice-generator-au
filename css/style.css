@@ -628,6 +628,18 @@ a { color: var(--accent); }
 
 .sonic-card .btn:hover { background: #e7f5f0; }
 
+.sonic-card .sc-ios-note {
+  display: block;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #9fe2cf;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 500;
+}
+
+.sonic-card .sc-ios-note:hover { color: #fff; text-decoration: underline; }
+
 .sonic-toast {
   position: fixed;
   bottom: 20px;
@@ -864,6 +876,17 @@ a { color: var(--accent); }
 
 .repeat-banner .btn:hover { background: var(--accent-light); }
 
+.repeat-banner .btn-ios {
+  background: transparent;
+  color: #d6f5ec;
+  border: 1px solid rgba(159, 226, 207, 0.55);
+}
+
+.repeat-banner .btn-ios:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
 .repeat-banner .rb-close {
   border: none;
   background: none;
@@ -980,6 +1003,36 @@ a { color: var(--accent); }
   margin-right: 7px;
 }
 
+.sonic-modal .sm-ios-link {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent-dark);
+  background: #edf8f4;
+  border: 1px solid #bfe0d4;
+}
+
+.sonic-modal .sm-ios-link:hover {
+  background: #dff2eb;
+}
+
+.sonic-modal .sm-ios-link.is-ios {
+  background: #17252e;
+  color: #fff;
+  border-color: #17252e;
+  padding: 11px 14px;
+}
+
+.sonic-modal .sm-ios-link.is-ios:hover {
+  background: #0d1920;
+}
+
 .sonic-modal .sm-dismiss {
   display: block;
   width: 100%;
@@ -1025,6 +1078,24 @@ a { color: var(--accent); }
   padding: 10px 20px;
   font-size: 14.5px;
   text-decoration: none;
+}
+
+.sonic-callout .sc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sonic-callout .btn-ios {
+  background: #17252e;
+  color: #fff;
+  border: 1px solid #17252e;
+}
+
+.sonic-callout .btn-ios:hover {
+  background: #0d1920;
+  color: #fff;
 }
 
 /* mobile floating download */

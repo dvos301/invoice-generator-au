@@ -30,7 +30,7 @@ for f in sys.argv[1:]:
   <meta name="description" content="{e(p['meta'])}">
   <link rel="canonical" href="{url}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/css/style.css?v=6">
+  <link rel="stylesheet" href="/css/style.css?v=8">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{e(p['h1'])}">

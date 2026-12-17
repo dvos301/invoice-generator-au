@@ -593,6 +593,9 @@
 
   var SONIC_TRY_URL = "https://invoicesonic.com/try";
   var SONIC_HANDOFF_API = "https://invoicesonic.com/api/public/handoff";
+  var SONIC_IOS_URL = "https://apps.apple.com/app/id6790073334";
+  var IS_IOS = /iPhone|iPad|iPod/i.test(navigator.userAgent || "") ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
   function sonicLink(placement) {
     return SONIC_TRY_URL + "?utm_source=invoice-generator.com.au&utm_medium=referral&utm_campaign=" + encodeURIComponent(placement);
@@ -842,6 +845,10 @@
     backdrop.setAttribute("role", "dialog");
     backdrop.setAttribute("aria-modal", "true");
     backdrop.setAttribute("aria-label", head);
+    var iosModalCta = IS_IOS
+      ? '<a class="sm-ios-link is-ios js-modal-ios" href="' + SONIC_IOS_URL + '" target="_blank" rel="noopener">📱 Prefer an iPhone app? Download InvoiceSonic (7-day free trial) →</a>'
+      : '<a class="sm-ios-link js-modal-ios" href="' + SONIC_IOS_URL + '" target="_blank" rel="noopener">Also on iPhone — Download on the App Store (7-day free trial) →</a>';
+
     backdrop.innerHTML =
       '<div class="sonic-modal">' +
         '<button type="button" class="sm-close" aria-label="Close">×</button>' +
@@ -854,6 +861,7 @@
           "<li>Automatic polite reminders at 7, 14 &amp; 30 days overdue</li>" +
         "</ul>" +
         '<button type="button" class="btn btn-primary js-modal-handoff">' + cta + "</button>" +
+        iosModalCta +
         '<button type="button" class="sm-dismiss">No thanks, keep using the free PDF tool</button>' +
       "</div>";
 
@@ -875,6 +883,12 @@
       closeModal();
       launchSonicHandoff(placement, repeat ? "repeat" : "email");
     });
+    var modalIosEl = backdrop.querySelector(".js-modal-ios");
+    if (modalIosEl) {
+      modalIosEl.addEventListener("click", function () {
+        track("sonic_ios_click", { placement: "post_download_modal", is_ios: IS_IOS, count: count, doc_kind: kind });
+      });
+    }
 
     track("sonic_toast_shown", eventParams);
     document.body.appendChild(backdrop);
@@ -1004,11 +1018,15 @@
       banner.className = "repeat-banner";
       banner.setAttribute("role", "region");
       banner.setAttribute("aria-label", "Import into InvoiceSonic");
+      var repeatIosBtn = IS_IOS
+        ? '<a class="btn btn-ios js-repeat-ios" href="' + SONIC_IOS_URL + '" target="_blank" rel="noopener">iPhone App →</a>'
+        : "";
       banner.innerHTML =
         '<div class="repeat-banner-inner">' +
           '<div class="repeat-banner-copy"><strong>Typing your ABN, BSB &amp; client details again?</strong> Import this invoice into InvoiceSonic once — reuse clients, track opens &amp; auto-chase late payers ($5 first month).</div>' +
           '<div class="repeat-banner-actions">' +
             '<button type="button" class="btn js-repeat-handoff">Import this invoice →</button>' +
+            repeatIosBtn +
             '<button type="button" class="rb-close" aria-label="Dismiss banner">×</button>' +
           "</div>" +
         "</div>";
@@ -1016,12 +1034,33 @@
         track("sonic_click", { placement: "repeat_user_banner", count: getDownloadCount() });
         launchSonicHandoff("repeat_user_banner", "repeat");
       });
+      var repeatIosEl = banner.querySelector(".js-repeat-ios");
+      if (repeatIosEl) {
+        repeatIosEl.addEventListener("click", function () {
+          track("sonic_ios_click", { placement: "repeat_user_banner", is_ios: true, count: getDownloadCount() });
+        });
+      }
       banner.querySelector(".rb-close").addEventListener("click", function () {
         banner.remove();
         try { sessionStorage.setItem("ig-repeat-banner-dismissed", "1"); } catch (e) {}
       });
       gen.parentNode.insertBefore(banner, gen);
       track("sonic_repeat_banner_shown", { count: getDownloadCount(), page: CFG.storageKey });
+    }
+
+    // 4. Add direct iOS App Store link inside side-panel .sonic-card across all tool pages
+    var sonicCard = $(".side-panel .sonic-card");
+    if (sonicCard && !sonicCard.querySelector(".sc-ios-note")) {
+      var iosSide = document.createElement("a");
+      iosSide.className = "sc-ios-note";
+      iosSide.href = SONIC_IOS_URL;
+      iosSide.target = "_blank";
+      iosSide.rel = "noopener";
+      iosSide.textContent = "Or get the iPhone app (7-day free trial) →";
+      iosSide.addEventListener("click", function () {
+        track("sonic_ios_click", { placement: "side_panel_ios", is_ios: IS_IOS, page: CFG.storageKey });
+      });
+      sonicCard.appendChild(iosSide);
     }
   }
 
